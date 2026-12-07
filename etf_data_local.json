@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T07:01:08.009120",
-  "update_time": "2026-12-07 07:01",
+  "generated_at": "2026-12-07T13:01:40.443305",
+  "update_time": "2026-12-07 13:01",
   "etf_count": 84,
   "stock_count": 155,
   "ratio_count": 26,
   "regime": {
     "overall": "NEUTRAL",
     "riskScore": 0,
-    "cycleScore": -2,
+    "cycleScore": 0,
     "signals": {
       "BREADTH": {
         "value": "8/11 POSITIVE",
@@ -16,41 +16,41 @@
         "total": 11
       },
       "VXX": {
-        "value": "COMPLACENT",
-        "score": 1,
-        "level": 20.54,
-        "change": -3.16
+        "value": "NEUTRAL",
+        "score": 0,
+        "level": null,
+        "change": null
       },
       "SPY_TLT": {
         "value": "NEUTRAL",
         "score": 0,
-        "level": 9.0433,
-        "change": 0.57
+        "level": null,
+        "change": null
       },
       "HYG_LQD": {
-        "value": "CREDIT STRESS ↑",
-        "score": -1,
-        "level": 0.7395,
-        "change": 0.35
+        "value": "NEUTRAL",
+        "score": 0,
+        "level": null,
+        "change": null
       },
       "XLY_XLP": {
-        "value": "CONTRACTION ↓",
-        "score": -1,
-        "level": 1.2951,
-        "change": -1.8
+        "value": "NEUTRAL",
+        "score": 0,
+        "level": null,
+        "change": null
       },
       "CPER_GLD": {
-        "value": "DEFLATION ↓",
-        "score": -1,
-        "level": 0.0967,
-        "change": -2.6
+        "value": "NEUTRAL",
+        "score": 0,
+        "level": null,
+        "change": null
       }
     },
     "breadth": {
       "positive": 8,
       "total": 11
     },
-    "note": "Cycle weak but market holding"
+    "note": "No signals but broad participation"
   },
   "ratios": [
     {
@@ -58,20 +58,20 @@
       "name": "Fear Index (VIX)",
       "category": "Risk-On/Off",
       "values": {
-        "1W": 20.54,
-        "2W": 20.54,
-        "1M": 20.54,
-        "3M": 20.54,
-        "6M": 20.54,
-        "12M": 20.54
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       },
       "changes": {
-        "1W": -3.16,
-        "2W": -12.97,
-        "1M": -6.42,
-        "3M": 12.24,
-        "6M": -22.78,
-        "12M": -34.25
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       }
     },
     {
@@ -79,20 +79,20 @@
       "name": "Stocks vs Bonds",
       "category": "Risk-On/Off",
       "values": {
-        "1W": 9.0433,
-        "2W": 9.0433,
-        "1M": 9.0433,
-        "3M": 9.0433,
-        "6M": 9.0433,
-        "12M": 9.0433
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       },
       "changes": {
-        "1W": 0.57,
-        "2W": 2.28,
-        "1M": 0.75,
-        "3M": -3.61,
-        "6M": 4.27,
-        "12M": 12.84
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       }
     },
     {
@@ -100,20 +100,20 @@
       "name": "Credit Spread",
       "category": "Risk-On/Off",
       "values": {
-        "1W": 0.7395,
-        "2W": 0.7395,
-        "1M": 0.7395,
-        "3M": 0.7395,
-        "6M": 0.7395,
-        "12M": 0.7395
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       },
       "changes": {
-        "1W": 0.35,
-        "2W": 0.44,
-        "1M": 0.1,
-        "3M": -1.25,
-        "6M": 1.1,
-        "12M": 2.7
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       }
     },
     {
@@ -121,20 +121,20 @@
       "name": "Gold vs Stocks",
       "category": "Risk-On/Off",
       "values": {
-        "1W": 0.4765,
-        "2W": 0.4765,
-        "1M": 0.4765,
-        "3M": 0.4765,
-        "6M": 0.4765,
-        "12M": 0.4765
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       },
       "changes": {
-        "1W": 5.14,
-        "2W": 3.34,
-        "1M": -5.95,
-        "3M": -10.16,
-        "6M": -8.19,
-        "12M": -16.89
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       }
     },
     {
@@ -142,20 +142,20 @@
       "name": "Small vs Large Cap",
       "category": "Risk-On/Off",
       "values": {
-        "1W": 0.3788,
-        "2W": 0.3788,
-        "1M": 0.3788,
-        "3M": 0.3788,
-        "6M": 0.3788,
-        "12M": 0.3788
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       },
       "changes": {
-        "1W": 1.47,
-        "2W": 2.96,
-        "1M": 1.78,
-        "3M": -0.62,
-        "6M": -2.58,
-        "12M": 2.86
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       }
     },
     {
@@ -163,20 +163,20 @@
       "name": "Speculation Index",
       "category": "Risk-On/Off",
       "values": {
-        "1W": 0.0989,
-        "2W": 0.0989,
-        "1M": 0.0989,
-        "3M": 0.0989,
-        "6M": 0.0989,
-        "12M": 0.0989
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       },
       "changes": {
-        "1W": 1.4,
-        "2W": 2.97,
-        "1M": -3.65,
-        "3M": -11.07,
-        "6M": -2.25,
-        "12M": -19.04
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       }
     },
     {
@@ -184,20 +184,20 @@
       "name": "Consumer Cycle",
       "category": "Economic Cycle",
       "values": {
-        "1W": 1.2951,
-        "2W": 1.2951,
-        "1M": 1.2951,
-        "3M": 1.2951,
-        "6M": 1.2951,
-        "12M": 1.2951
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       },
       "changes": {
-        "1W": -1.8,
-        "2W": 0.1,
-        "1M": -0.78,
-        "3M": -4.78,
-        "6M": -3.35,
-        "12M": -15.99
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       }
     },
     {
@@ -205,20 +205,20 @@
       "name": "Copper/Gold Ratio",
       "category": "Economic Cycle",
       "values": {
-        "1W": 0.0967,
-        "2W": 0.0967,
-        "1M": 0.0967,
-        "3M": 0.0967,
-        "6M": 0.0967,
-        "12M": 0.0967
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       },
       "changes": {
-        "1W": -2.6,
-        "2W": -4.74,
-        "1M": -4.36,
-        "3M": -4.97,
-        "6M": -3.96,
-        "12M": 14.75
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       }
     },
     {
@@ -226,20 +226,20 @@
       "name": "Industrial Strength",
       "category": "Economic Cycle",
       "values": {
-        "1W": 0.2344,
-        "2W": 0.2344,
-        "1M": 0.2344,
-        "3M": 0.2344,
-        "6M": 0.2344,
-        "12M": 0.2344
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       },
       "changes": {
-        "1W": 2.9,
-        "2W": 4.2,
-        "1M": 5.94,
-        "3M": 4.04,
-        "6M": 0.23,
-        "12M": 4.53
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       }
     },
     {
@@ -247,20 +247,20 @@
       "name": "Retail Strength",
       "category": "Economic Cycle",
       "values": {
-        "1W": 0.1202,
-        "2W": 0.1202,
-        "1M": 0.1202,
-        "3M": 0.1202,
-        "6M": 0.1202,
-        "12M": 0.1202
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       },
       "changes": {
-        "1W": -1.24,
-        "2W": -0.92,
-        "1M": -1.21,
-        "3M": 8.71,
-        "6M": 2.56,
-        "12M": -5.47
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       }
     },
     {
@@ -268,20 +268,20 @@
       "name": "Semis Leadership",
       "category": "Economic Cycle",
       "values": {
-        "1W": 0.189,
-        "2W": 0.189,
-        "1M": 0.189,
-        "3M": 0.189,
-        "6M": 0.189,
-        "12M": 0.189
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       },
       "changes": {
-        "1W": 0.44,
-        "2W": -2.65,
-        "1M": 1.78,
-        "3M": -18.9,
-        "6M": -24.34,
-        "12M": 23.12
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       }
     },
     {
@@ -289,20 +289,20 @@
       "name": "Energy vs Market",
       "category": "Inflation",
       "values": {
-        "1W": 0.0864,
-        "2W": 0.0864,
-        "1M": 0.0864,
-        "3M": 0.0864,
-        "6M": 0.0864,
-        "12M": 0.0864
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       },
       "changes": {
-        "1W": 1.78,
-        "2W": 4.24,
-        "1M": 3.1,
-        "3M": 1.21,
-        "6M": 8.48,
-        "12M": 31.41
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       }
     },
     {
@@ -310,20 +310,20 @@
       "name": "Breakeven Inflation",
       "category": "Inflation",
       "values": {
-        "1W": 1.1467,
-        "2W": 1.1467,
-        "1M": 1.1467,
-        "3M": 1.1467,
-        "6M": 1.1467,
-        "12M": 1.1467
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       },
       "changes": {
-        "1W": -0.57,
-        "2W": -0.46,
-        "1M": -0.88,
-        "3M": -1.85,
-        "6M": -1.49,
-        "12M": 0.3
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       }
     },
     {
@@ -331,20 +331,20 @@
       "name": "Agri vs Market",
       "category": "Inflation",
       "values": {
-        "1W": 0.0364,
-        "2W": 0.0364,
-        "1M": 0.0364,
-        "3M": 0.0364,
-        "6M": 0.0364,
-        "12M": 0.0364
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       },
       "changes": {
-        "1W": 0.7,
-        "2W": 0.11,
-        "1M": 2.42,
-        "3M": -4.62,
-        "6M": -0.3,
-        "12M": -3.55
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       }
     },
     {
@@ -352,20 +352,20 @@
       "name": "Yield Curve",
       "category": "Fed/Rates",
       "values": {
-        "1W": 0.991,
-        "2W": 0.991,
-        "1M": 0.991,
-        "3M": 0.991,
-        "6M": 0.991,
-        "12M": 0.991
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       },
       "changes": {
-        "1W": -0.87,
-        "2W": -1.04,
-        "1M": -1.25,
-        "3M": -0.81,
-        "6M": -3.88,
-        "12M": -5.92
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       }
     },
     {
@@ -373,20 +373,20 @@
       "name": "Duration Preference",
       "category": "Fed/Rates",
       "values": {
-        "1W": 0.8859,
-        "2W": 0.8859,
-        "1M": 0.8859,
-        "3M": 0.8859,
-        "6M": 0.8859,
-        "12M": 0.8859
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       },
       "changes": {
-        "1W": -0.41,
-        "2W": -0.62,
-        "1M": -0.66,
-        "3M": -0.25,
-        "6M": -1.96,
-        "12M": -2.62
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       }
     },
     {
@@ -394,20 +394,20 @@
       "name": "Dollar Strength",
       "category": "Fed/Rates",
       "values": {
-        "1W": 30.01,
-        "2W": 30.01,
-        "1M": 30.01,
-        "3M": 30.01,
-        "6M": 30.01,
-        "12M": 30.01
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       },
       "changes": {
-        "1W": 0.6,
-        "2W": 0.77,
-        "1M": 3.02,
-        "3M": 7.26,
-        "6M": 6.99,
-        "12M": 10.21
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       }
     },
     {
@@ -415,20 +415,20 @@
       "name": "EM vs US",
       "category": "Global",
       "values": {
-        "1W": 0.0812,
-        "2W": 0.0812,
-        "1M": 0.0812,
-        "3M": 0.0812,
-        "6M": 0.0812,
-        "12M": 0.0812
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       },
       "changes": {
-        "1W": -0.4,
-        "2W": 1.43,
-        "1M": 0.65,
-        "3M": -9.81,
-        "6M": -8.87,
-        "12M": 2.61
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       }
     },
     {
@@ -436,20 +436,20 @@
       "name": "China vs US",
       "category": "Global",
       "values": {
-        "1W": 0.0427,
-        "2W": 0.0427,
-        "1M": 0.0427,
-        "3M": 0.0427,
-        "6M": 0.0427,
-        "12M": 0.0427
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       },
       "changes": {
-        "1W": -1.62,
-        "2W": -2.58,
-        "1M": -10.25,
-        "3M": -6.1,
-        "6M": -10.73,
-        "12M": -24.37
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       }
     },
     {
@@ -457,20 +457,20 @@
       "name": "China Tech vs US Tech",
       "category": "Global",
       "values": {
-        "1W": 0.0322,
-        "2W": 0.0322,
-        "1M": 0.0322,
-        "3M": 0.0322,
-        "6M": 0.0322,
-        "12M": 0.0322
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       },
       "changes": {
-        "1W": -3.02,
-        "2W": -2.19,
-        "1M": -15.18,
-        "3M": -7.11,
-        "6M": -15.79,
-        "12M": -42.71
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       }
     },
     {
@@ -478,20 +478,20 @@
       "name": "India vs EM",
       "category": "Global",
       "values": {
-        "1W": 0.8894,
-        "2W": 0.8894,
-        "1M": 0.8894,
-        "3M": 0.8894,
-        "6M": 0.8894,
-        "12M": 0.8894
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       },
       "changes": {
-        "1W": -0.52,
-        "2W": -1.35,
-        "1M": 3.69,
-        "3M": 25.14,
-        "6M": 20.95,
-        "12M": -10.71
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       }
     },
     {
@@ -499,20 +499,20 @@
       "name": "Europe vs US",
       "category": "Global",
       "values": {
-        "1W": 0.1185,
-        "2W": 0.1185,
-        "1M": 0.1185,
-        "3M": 0.1185,
-        "6M": 0.1185,
-        "12M": 0.1185
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       },
       "changes": {
-        "1W": 1.6,
-        "2W": 1.2,
-        "1M": -0.24,
-        "3M": 0.12,
-        "6M": 0.22,
-        "12M": 1.09
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       }
     },
     {
@@ -520,20 +520,20 @@
       "name": "Japan vs US",
       "category": "Global",
       "values": {
-        "1W": 0.1247,
-        "2W": 0.1247,
-        "1M": 0.1247,
-        "3M": 0.1247,
-        "6M": 0.1247,
-        "12M": 0.1247
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       },
       "changes": {
-        "1W": 1.59,
-        "2W": 3.61,
-        "1M": 3.85,
-        "3M": -2.27,
-        "6M": 1.31,
-        "12M": 5.47
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       }
     },
     {
@@ -541,20 +541,20 @@
       "name": "Tech vs Financials",
       "category": "Sector Rotation",
       "values": {
-        "1W": 2.8487,
-        "2W": 2.8487,
-        "1M": 2.8487,
-        "3M": 2.8487,
-        "6M": 2.8487,
-        "12M": 2.8487
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       },
       "changes": {
-        "1W": 0.1,
-        "2W": -2.37,
-        "1M": -1.16,
-        "3M": -13.68,
-        "6M": -16.16,
-        "12M": 1.47
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       }
     },
     {
@@ -562,20 +562,20 @@
       "name": "Cyclical vs Defensive",
       "category": "Sector Rotation",
       "values": {
-        "1W": 0.647,
-        "2W": 0.647,
-        "1M": 0.647,
-        "3M": 0.647,
-        "6M": 0.647,
-        "12M": 0.647
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       },
       "changes": {
-        "1W": -1.4,
-        "2W": -0.72,
-        "1M": 1.7,
-        "3M": -4.31,
-        "6M": -13.2,
-        "12M": -18.44
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       }
     },
     {
@@ -583,20 +583,20 @@
       "name": "Materials vs Staples",
       "category": "Sector Rotation",
       "values": {
-        "1W": 0.5678,
-        "2W": 0.5678,
-        "1M": 0.5678,
-        "3M": 0.5678,
-        "6M": 0.5678,
-        "12M": 0.5678
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       },
       "changes": {
-        "1W": -0.1,
-        "2W": 2.84,
-        "1M": -1.54,
-        "3M": -8.42,
-        "6M": -2.64,
-        "12M": 1.13
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       }
     }
   ],
@@ -840,7 +840,7 @@
         "ACCELERATION": -0.27,
         "QUALITY": 0.99,
         "SHARPE": 6.1,
-        "SORTINO": 1.44,
+        "SORTINO": 1.45,
         "STABILITY": 6.04
       },
       "12M": {
