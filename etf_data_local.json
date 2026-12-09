@@ -1,13 +1,14 @@
 {
-  "generated_at": "2026-12-09T13:01:41.005320",
-  "update_time": "2026-12-09 13:01",
+  "generated_at": "2026-12-09T16:02:17.071188",
+  "update_time": "2026-12-09 16:02",
   "etf_count": 84,
-  "stock_count": 155,
-  "ratio_count": 26,
+  "stock_count": 173,
+  "ratio_count": 33,
   "regime": {
-    "overall": "NEUTRAL",
-    "riskScore": 0,
-    "cycleScore": 0,
+    "missingInputs": [],
+    "overall": "RISK-OFF",
+    "riskScore": -2,
+    "cycleScore": -2,
     "signals": {
       "BREADTH": {
         "value": "4/11 POSITIVE",
@@ -16,588 +17,773 @@
         "total": 11
       },
       "VXX": {
-        "value": "NEUTRAL",
-        "score": 0,
-        "level": null,
-        "change": null
+        "value": "ELEVATED ↑",
+        "score": -1,
+        "level": 21.83,
+        "change": 13.34,
+        "source": "^VIX"
       },
       "SPY_TLT": {
-        "value": "NEUTRAL",
-        "score": 0,
-        "level": null,
-        "change": null
+        "value": "RISK-OFF ↓",
+        "score": -1,
+        "level": 9.0117,
+        "change": -2.6
       },
       "HYG_LQD": {
-        "value": "NEUTRAL",
+        "value": "NEUTRAL ↓",
         "score": 0,
-        "level": null,
-        "change": null
+        "level": 0.8387,
+        "change": -0.42,
+        "change1M": -0.25,
+        "source": "HYG/IEF"
       },
       "XLY_XLP": {
-        "value": "NEUTRAL",
-        "score": 0,
-        "level": null,
-        "change": null
+        "value": "CONTRACTION ↓",
+        "score": -1,
+        "level": 1.2741,
+        "change": -5.01
       },
       "CPER_GLD": {
-        "value": "NEUTRAL",
-        "score": 0,
-        "level": null,
-        "change": null
+        "value": "DEFLATION ↓",
+        "score": -1,
+        "level": 0.0962,
+        "change": -4.09
       }
     },
     "breadth": {
       "positive": 4,
       "total": 11
     },
-    "note": "No signals - narrow participation"
+    "note": "Full defensive mode - risk stress and contraction"
   },
   "ratios": [
     {
-      "id": "VXX_LEVEL",
+      "id": "VIX_LEVEL",
       "name": "Fear Index (VIX)",
       "category": "Risk-On/Off",
       "values": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
+        "1W": 21.83,
+        "2W": 21.83,
+        "1M": 21.83,
+        "3M": 21.83,
+        "6M": 21.83,
+        "12M": 21.83
       },
       "changes": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
-      }
+        "1W": 13.34,
+        "2W": -17.19,
+        "1M": 9.59,
+        "3M": 22.37,
+        "6M": 12.29,
+        "12M": 38.43
+      },
+      "asOf": "2026-12-08"
+    },
+    {
+      "id": "VIX_VIX3M",
+      "name": "VIX Term Structure (>1 = stress)",
+      "category": "Risk-On/Off",
+      "values": {
+        "1W": 0.9566,
+        "2W": 0.9566,
+        "1M": 0.9566,
+        "3M": 0.9566,
+        "6M": 0.9566,
+        "12M": 0.9566
+      },
+      "changes": {
+        "1W": 3.21,
+        "2W": -8.36,
+        "1M": -8.22,
+        "3M": 9.67,
+        "6M": 2.59,
+        "12M": 19.62
+      },
+      "asOf": "2026-12-08"
+    },
+    {
+      "id": "MOVE_LEVEL",
+      "name": "Bond Volatility (MOVE)",
+      "category": "Risk-On/Off",
+      "values": {
+        "1W": 93.51,
+        "2W": 93.51,
+        "1M": 93.51,
+        "3M": 93.51,
+        "6M": 93.51,
+        "12M": 93.51
+      },
+      "changes": {
+        "1W": 3.27,
+        "2W": -7.33,
+        "1M": -4.5,
+        "3M": 27.92,
+        "6M": 24.35,
+        "12M": 40.7
+      },
+      "asOf": "2026-12-08"
+    },
+    {
+      "id": "VXX_LEVEL",
+      "name": "VIX Futures ETN (VXX)",
+      "category": "Risk-On/Off",
+      "values": {
+        "1W": 20.69,
+        "2W": 20.69,
+        "1M": 20.69,
+        "3M": 20.69,
+        "6M": 20.69,
+        "12M": 20.69
+      },
+      "changes": {
+        "1W": 5.56,
+        "2W": -12.33,
+        "1M": -5.74,
+        "3M": 13.06,
+        "6M": -17.8,
+        "12M": -32.65
+      },
+      "asOf": "2026-12-08"
     },
     {
       "id": "SPY_TLT",
       "name": "Stocks vs Bonds",
       "category": "Risk-On/Off",
       "values": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
+        "1W": 9.0117,
+        "2W": 9.0117,
+        "1M": 9.0117,
+        "3M": 9.0117,
+        "6M": 9.0117,
+        "12M": 9.0117
       },
       "changes": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
-      }
+        "1W": -2.6,
+        "2W": 1.92,
+        "1M": 0.4,
+        "3M": -3.95,
+        "6M": 2.56,
+        "12M": 12.27
+      },
+      "asOf": "2026-12-08"
+    },
+    {
+      "id": "HYG_IEF",
+      "name": "HY Credit vs Treasuries",
+      "category": "Risk-On/Off",
+      "values": {
+        "1W": 0.8387,
+        "2W": 0.8387,
+        "1M": 0.8387,
+        "3M": 0.8387,
+        "6M": 0.8387,
+        "12M": 0.8387
+      },
+      "changes": {
+        "1W": -0.42,
+        "2W": 0.44,
+        "1M": -0.25,
+        "3M": -2.14,
+        "6M": -0.48,
+        "12M": 1.99
+      },
+      "asOf": "2026-12-08"
     },
     {
       "id": "HYG_LQD",
-      "name": "Credit Spread",
+      "name": "HY vs IG Credit",
       "category": "Risk-On/Off",
       "values": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
+        "1W": 0.7383,
+        "2W": 0.7383,
+        "1M": 0.7383,
+        "3M": 0.7383,
+        "6M": 0.7383,
+        "12M": 0.7383
       },
       "changes": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
-      }
+        "1W": -0.41,
+        "2W": 0.27,
+        "1M": -0.08,
+        "3M": -1.42,
+        "6M": 0.96,
+        "12M": 2.5
+      },
+      "asOf": "2026-12-08"
     },
     {
       "id": "GLD_SPY",
       "name": "Gold vs Stocks",
       "category": "Risk-On/Off",
       "values": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
+        "1W": 0.4757,
+        "2W": 0.4757,
+        "1M": 0.4757,
+        "3M": 0.4757,
+        "6M": 0.4757,
+        "12M": 0.4757
       },
       "changes": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
-      }
+        "1W": 6.35,
+        "2W": 3.18,
+        "1M": -6.1,
+        "3M": -10.3,
+        "6M": -10.72,
+        "12M": -16.49
+      },
+      "asOf": "2026-12-08"
     },
     {
       "id": "IWM_SPY",
       "name": "Small vs Large Cap",
       "category": "Risk-On/Off",
       "values": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
+        "1W": 0.3734,
+        "2W": 0.3734,
+        "1M": 0.3734,
+        "3M": 0.3734,
+        "6M": 0.3734,
+        "12M": 0.3734
       },
       "changes": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
-      }
+        "1W": 0.17,
+        "2W": 1.5,
+        "1M": 0.33,
+        "3M": -2.03,
+        "6M": -3.44,
+        "12M": 2.04
+      },
+      "asOf": "2026-12-08"
     },
     {
       "id": "ARKK_SPY",
       "name": "Speculation Index",
       "category": "Risk-On/Off",
       "values": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
+        "1W": 0.098,
+        "2W": 0.098,
+        "1M": 0.098,
+        "3M": 0.098,
+        "6M": 0.098,
+        "12M": 0.098
       },
       "changes": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
-      }
+        "1W": -1.88,
+        "2W": 2.04,
+        "1M": -4.52,
+        "3M": -11.87,
+        "6M": -4.19,
+        "12M": -18.85
+      },
+      "asOf": "2026-12-08"
     },
     {
       "id": "XLY_XLP",
       "name": "Consumer Cycle",
       "category": "Economic Cycle",
       "values": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
+        "1W": 1.2741,
+        "2W": 1.2741,
+        "1M": 1.2741,
+        "3M": 1.2741,
+        "6M": 1.2741,
+        "12M": 1.2741
       },
       "changes": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
-      }
+        "1W": -5.01,
+        "2W": -1.52,
+        "1M": -2.39,
+        "3M": -6.32,
+        "6M": -8.38,
+        "12M": -18.07
+      },
+      "asOf": "2026-12-08"
     },
     {
       "id": "CPER_GLD",
       "name": "Copper/Gold Ratio",
       "category": "Economic Cycle",
       "values": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
+        "1W": 0.0962,
+        "2W": 0.0962,
+        "1M": 0.0962,
+        "3M": 0.0962,
+        "6M": 0.0962,
+        "12M": 0.0962
       },
       "changes": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
-      }
+        "1W": -4.09,
+        "2W": -5.28,
+        "1M": -4.9,
+        "3M": -5.51,
+        "6M": -2.64,
+        "12M": 11.43
+      },
+      "asOf": "2026-12-08"
     },
     {
       "id": "XLI_SPY",
       "name": "Industrial Strength",
       "category": "Economic Cycle",
       "values": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
+        "1W": 0.2302,
+        "2W": 0.2302,
+        "1M": 0.2302,
+        "3M": 0.2302,
+        "6M": 0.2302,
+        "12M": 0.2302
       },
       "changes": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
-      }
+        "1W": 0.08,
+        "2W": 2.35,
+        "1M": 4.07,
+        "3M": 2.2,
+        "6M": -3.36,
+        "12M": 2.19
+      },
+      "asOf": "2026-12-08"
     },
     {
       "id": "XRT_SPY",
       "name": "Retail Strength",
       "category": "Economic Cycle",
       "values": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
+        "1W": 0.1188,
+        "2W": 0.1188,
+        "1M": 0.1188,
+        "3M": 0.1188,
+        "6M": 0.1188,
+        "12M": 0.1188
       },
       "changes": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
-      }
+        "1W": -0.83,
+        "2W": -2.09,
+        "1M": -2.38,
+        "3M": 7.42,
+        "6M": 3.16,
+        "12M": -5.68
+      },
+      "asOf": "2026-12-08"
     },
     {
       "id": "SOXX_SPY",
       "name": "Semis Leadership",
       "category": "Economic Cycle",
       "values": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
+        "1W": 0.1808,
+        "2W": 0.1808,
+        "1M": 0.1808,
+        "3M": 0.1808,
+        "6M": 0.1808,
+        "12M": 0.1808
       },
       "changes": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
-      }
+        "1W": -7.77,
+        "2W": -6.88,
+        "1M": -2.64,
+        "3M": -22.42,
+        "6M": -29.17,
+        "12M": 19.29
+      },
+      "asOf": "2026-12-08"
     },
     {
       "id": "XLE_SPY",
       "name": "Energy vs Market",
       "category": "Inflation",
       "values": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
+        "1W": 0.0865,
+        "2W": 0.0865,
+        "1M": 0.0865,
+        "3M": 0.0865,
+        "6M": 0.0865,
+        "12M": 0.0865
       },
       "changes": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
-      }
+        "1W": 1.33,
+        "2W": 4.36,
+        "1M": 3.22,
+        "3M": 1.33,
+        "6M": 11.99,
+        "12M": 31.43
+      },
+      "asOf": "2026-12-08"
     },
     {
       "id": "TIP_IEF",
       "name": "Breakeven Inflation",
       "category": "Inflation",
       "values": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
+        "1W": 1.1482,
+        "2W": 1.1482,
+        "1M": 1.1482,
+        "3M": 1.1482,
+        "6M": 1.1482,
+        "12M": 1.1482
       },
       "changes": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
-      }
+        "1W": -0.37,
+        "2W": -0.33,
+        "1M": -0.75,
+        "3M": -1.72,
+        "6M": -1.36,
+        "12M": 0.46
+      },
+      "asOf": "2026-12-08"
     },
     {
       "id": "DBA_SPY",
       "name": "Agri vs Market",
       "category": "Inflation",
       "values": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
+        "1W": 0.0363,
+        "2W": 0.0363,
+        "1M": 0.0363,
+        "3M": 0.0363,
+        "6M": 0.0363,
+        "12M": 0.0363
       },
       "changes": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
-      }
+        "1W": 0.58,
+        "2W": 0.02,
+        "1M": 2.33,
+        "3M": -4.71,
+        "6M": 1.39,
+        "12M": -3.7
+      },
+      "asOf": "2026-12-08"
     },
     {
       "id": "TLT_SHY",
-      "name": "Yield Curve",
+      "name": "Long vs Short Treasuries (TLT/SHY)",
       "category": "Fed/Rates",
       "values": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
+        "1W": 0.9894,
+        "2W": 0.9894,
+        "1M": 0.9894,
+        "3M": 0.9894,
+        "6M": 0.9894,
+        "12M": 0.9894
       },
       "changes": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
-      }
+        "1W": 0.49,
+        "2W": -1.2,
+        "1M": -1.41,
+        "3M": -0.97,
+        "6M": -4.31,
+        "12M": -6.22
+      },
+      "asOf": "2026-12-08"
     },
     {
       "id": "TLT_IEF",
       "name": "Duration Preference",
       "category": "Fed/Rates",
       "values": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
+        "1W": 0.8846,
+        "2W": 0.8846,
+        "1M": 0.8846,
+        "3M": 0.8846,
+        "6M": 0.8846,
+        "12M": 0.8846
       },
       "changes": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
-      }
+        "1W": 0.24,
+        "2W": -0.77,
+        "1M": -0.81,
+        "3M": -0.4,
+        "6M": -2.29,
+        "12M": -2.65
+      },
+      "asOf": "2026-12-08"
     },
     {
       "id": "UUP_LEVEL",
       "name": "Dollar Strength",
       "category": "Fed/Rates",
       "values": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
+        "1W": 29.95,
+        "2W": 29.95,
+        "1M": 29.95,
+        "3M": 29.95,
+        "6M": 29.95,
+        "12M": 29.95
       },
       "changes": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
-      }
+        "1W": 0.13,
+        "2W": 0.57,
+        "1M": 2.81,
+        "3M": 7.04,
+        "6M": 6.93,
+        "12M": 10.3
+      },
+      "asOf": "2026-12-08"
+    },
+    {
+      "id": "DXY_LEVEL",
+      "name": "Dollar Index (DXY)",
+      "category": "Fed/Rates",
+      "values": {
+        "1W": 104.74,
+        "2W": 104.74,
+        "1M": 104.74,
+        "3M": 104.74,
+        "6M": 104.74,
+        "12M": 104.74
+      },
+      "changes": {
+        "1W": 0.02,
+        "2W": 0.4,
+        "1M": 2.39,
+        "3M": 6.04,
+        "6M": 4.83,
+        "12M": 5.81
+      },
+      "asOf": "2026-12-08"
+    },
+    {
+      "id": "US10Y",
+      "name": "10Y Treasury Yield (%)",
+      "category": "Fed/Rates",
+      "values": {
+        "1W": 5.004,
+        "2W": 5.004,
+        "1M": 5.004,
+        "3M": 5.004,
+        "6M": 5.004,
+        "12M": 5.004
+      },
+      "changes": {
+        "1W": -0.05,
+        "2W": 0.09,
+        "1M": 0.14,
+        "3M": 0.17,
+        "6M": 0.48,
+        "12M": 0.87
+      },
+      "changeUnit": "pp",
+      "asOf": "2026-12-08"
+    },
+    {
+      "id": "CURVE_10Y3M",
+      "name": "Yield Curve 10Y-3M (pp)",
+      "category": "Fed/Rates",
+      "values": {
+        "1W": 0.757,
+        "2W": 0.757,
+        "1M": 0.757,
+        "3M": 0.757,
+        "6M": 0.757,
+        "12M": 0.757
+      },
+      "changes": {
+        "1W": -0.09,
+        "2W": -0.01,
+        "1M": -0.1,
+        "3M": -0.27,
+        "6M": -0.14,
+        "12M": 0.22
+      },
+      "changeUnit": "pp",
+      "asOf": "2026-12-08"
     },
     {
       "id": "EEM_SPY",
       "name": "EM vs US",
       "category": "Global",
       "values": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
+        "1W": 0.0807,
+        "2W": 0.0807,
+        "1M": 0.0807,
+        "3M": 0.0807,
+        "6M": 0.0807,
+        "12M": 0.0807
       },
       "changes": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
-      }
+        "1W": -1.35,
+        "2W": 0.73,
+        "1M": -0.05,
+        "3M": -10.43,
+        "6M": -9.68,
+        "12M": 1.9
+      },
+      "asOf": "2026-12-08"
     },
     {
       "id": "FXI_SPY",
       "name": "China vs US",
       "category": "Global",
       "values": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
+        "1W": 0.0433,
+        "2W": 0.0433,
+        "1M": 0.0433,
+        "3M": 0.0433,
+        "6M": 0.0433,
+        "12M": 0.0433
       },
       "changes": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
-      }
+        "1W": 0.81,
+        "2W": -1.11,
+        "1M": -8.89,
+        "3M": -4.67,
+        "6M": -7.76,
+        "12M": -24.99
+      },
+      "asOf": "2026-12-08"
     },
     {
       "id": "KWEB_QQQ",
       "name": "China Tech vs US Tech",
       "category": "Global",
       "values": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
+        "1W": 0.0336,
+        "2W": 0.0336,
+        "1M": 0.0336,
+        "3M": 0.0336,
+        "6M": 0.0336,
+        "12M": 0.0336
       },
       "changes": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
-      }
+        "1W": 3.74,
+        "2W": 2.21,
+        "1M": -11.36,
+        "3M": -2.93,
+        "6M": -9.38,
+        "12M": -40.94
+      },
+      "asOf": "2026-12-08"
     },
     {
       "id": "INDA_EEM",
       "name": "India vs EM",
       "category": "Global",
       "values": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
+        "1W": 0.9112,
+        "2W": 0.9112,
+        "1M": 0.9112,
+        "3M": 0.9112,
+        "6M": 0.9112,
+        "12M": 0.9112
       },
       "changes": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
-      }
+        "1W": 3.93,
+        "2W": 1.06,
+        "1M": 6.23,
+        "3M": 28.2,
+        "6M": 25.5,
+        "12M": -9.36
+      },
+      "asOf": "2026-12-08"
     },
     {
       "id": "VGK_SPY",
       "name": "Europe vs US",
       "category": "Global",
       "values": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
+        "1W": 0.1198,
+        "2W": 0.1198,
+        "1M": 0.1198,
+        "3M": 0.1198,
+        "6M": 0.1198,
+        "12M": 0.1198
       },
       "changes": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
-      }
+        "1W": 3.37,
+        "2W": 2.33,
+        "1M": 0.88,
+        "3M": 1.24,
+        "6M": 1.57,
+        "12M": 2.1
+      },
+      "asOf": "2026-12-08"
     },
     {
       "id": "EWJ_SPY",
       "name": "Japan vs US",
       "category": "Global",
       "values": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
+        "1W": 0.1238,
+        "2W": 0.1238,
+        "1M": 0.1238,
+        "3M": 0.1238,
+        "6M": 0.1238,
+        "12M": 0.1238
       },
       "changes": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
-      }
+        "1W": 0.64,
+        "2W": 2.87,
+        "1M": 3.11,
+        "3M": -2.96,
+        "6M": 0.33,
+        "12M": 4.63
+      },
+      "asOf": "2026-12-08"
     },
     {
       "id": "XLK_XLF",
       "name": "Tech vs Financials",
       "category": "Sector Rotation",
       "values": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
+        "1W": 2.8304,
+        "2W": 2.8304,
+        "1M": 2.8304,
+        "3M": 2.8304,
+        "6M": 2.8304,
+        "12M": 2.8304
       },
       "changes": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
-      }
+        "1W": -2.81,
+        "2W": -3.0,
+        "1M": -1.79,
+        "3M": -14.24,
+        "6M": -18.24,
+        "12M": 2.55
+      },
+      "asOf": "2026-12-08"
     },
     {
       "id": "XLY_XLV",
       "name": "Cyclical vs Defensive",
       "category": "Sector Rotation",
       "values": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
+        "1W": 0.6331,
+        "2W": 0.6331,
+        "1M": 0.6331,
+        "3M": 0.6331,
+        "6M": 0.6331,
+        "12M": 0.6331
       },
       "changes": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
-      }
+        "1W": -5.72,
+        "2W": -2.85,
+        "1M": -0.49,
+        "3M": -6.37,
+        "6M": -15.88,
+        "12M": -19.64
+      },
+      "asOf": "2026-12-08"
     },
     {
       "id": "XLB_XLP",
       "name": "Materials vs Staples",
       "category": "Sector Rotation",
       "values": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
+        "1W": 0.5559,
+        "2W": 0.5559,
+        "1M": 0.5559,
+        "3M": 0.5559,
+        "6M": 0.5559,
+        "12M": 0.5559
       },
       "changes": {
-        "1W": null,
-        "2W": null,
-        "1M": null,
-        "3M": null,
-        "6M": null,
-        "12M": null
-      }
+        "1W": -2.67,
+        "2W": 0.68,
+        "1M": -3.61,
+        "3M": -10.34,
+        "6M": -8.39,
+        "12M": -1.98
+      },
+      "asOf": "2026-12-08"
     }
   ],
   "etfs": [
@@ -1027,7 +1213,7 @@
         "STABILITY": -0.5
       },
       "6M": {
-        "RETURN": -3.69,
+        "RETURN": -3.68,
         "TREND": -10.33,
         "ACCELERATION": 29.6,
         "QUALITY": 0.4231,
@@ -7516,6 +7702,198 @@
       "MeanRevReason": "high_volatility"
     },
     {
+      "Symbol": "TSM",
+      "Name": "Taiwan Semiconductor",
+      "Category": "Technology",
+      "SubCategory": "Semiconductors",
+      "1W": {
+        "RETURN": -10.75,
+        "TREND": -99.81,
+        "ACCELERATION": -676.35,
+        "QUALITY": 0.8727,
+        "SHARPE": -13.17,
+        "SORTINO": -10,
+        "STABILITY": -10
+      },
+      "2W": {
+        "RETURN": -7.14,
+        "TREND": -35.49,
+        "ACCELERATION": -679.43,
+        "QUALITY": 0.0209,
+        "SHARPE": -3.23,
+        "SORTINO": -6.58,
+        "STABILITY": -10
+      },
+      "1M": {
+        "RETURN": -10.07,
+        "TREND": -76.27,
+        "ACCELERATION": 378.19,
+        "QUALITY": 0.3329,
+        "SHARPE": -1.24,
+        "SORTINO": -2.55,
+        "STABILITY": -4.27
+      },
+      "3M": {
+        "RETURN": -22.24,
+        "TREND": -66.87,
+        "ACCELERATION": -177.11,
+        "QUALITY": 0.6552,
+        "SHARPE": -1.44,
+        "SORTINO": -2.17,
+        "STABILITY": -2.43
+      },
+      "6M": {
+        "RETURN": -20.7,
+        "TREND": -22.72,
+        "ACCELERATION": -88.79,
+        "QUALITY": 0.2309,
+        "SHARPE": -0.63,
+        "SORTINO": -0.94,
+        "STABILITY": -0.95
+      },
+      "12M": {
+        "RETURN": 15.78,
+        "TREND": 35.4,
+        "ACCELERATION": -95.61,
+        "QUALITY": 0.4725,
+        "SHARPE": 0.55,
+        "SORTINO": 0.82,
+        "STABILITY": 0.74
+      },
+      "MomentumScore": null,
+      "MomentumReason": "ma_2w_le_1m",
+      "MeanRevScore": null,
+      "MeanRevReason": "high_volatility"
+    },
+    {
+      "Symbol": "NXPI",
+      "Name": "NXP Semiconductors",
+      "Category": "Technology",
+      "SubCategory": "Semiconductors",
+      "1W": {
+        "RETURN": -5.62,
+        "TREND": -94.97,
+        "ACCELERATION": -1399.6,
+        "QUALITY": 0.2839,
+        "SHARPE": -2.77,
+        "SORTINO": -7.37,
+        "STABILITY": -10
+      },
+      "2W": {
+        "RETURN": -0.37,
+        "TREND": 612.69,
+        "ACCELERATION": -473.84,
+        "QUALITY": 0.2668,
+        "SHARPE": 0.24,
+        "SORTINO": 0.53,
+        "STABILITY": 1.76
+      },
+      "1M": {
+        "RETURN": 2.73,
+        "TREND": 32.95,
+        "ACCELERATION": 341.15,
+        "QUALITY": 0.0276,
+        "SHARPE": 0.79,
+        "SORTINO": 1.37,
+        "STABILITY": 4.38
+      },
+      "3M": {
+        "RETURN": 14.74,
+        "TREND": 90.97,
+        "ACCELERATION": 3.14,
+        "QUALITY": 0.602,
+        "SHARPE": 1.29,
+        "SORTINO": 2.03,
+        "STABILITY": 5.42
+      },
+      "6M": {
+        "RETURN": -13.55,
+        "TREND": -22.53,
+        "ACCELERATION": 215.99,
+        "QUALITY": 0.1495,
+        "SHARPE": -0.33,
+        "SORTINO": -0.51,
+        "STABILITY": -0.52
+      },
+      "12M": {
+        "RETURN": 13.88,
+        "TREND": 14.16,
+        "ACCELERATION": -78.66,
+        "QUALITY": 0.0845,
+        "SHARPE": 0.5,
+        "SORTINO": 0.91,
+        "STABILITY": 0.78
+      },
+      "MomentumScore": null,
+      "MomentumReason": "dd_1m_high",
+      "MeanRevScore": null,
+      "MeanRevReason": "high_volatility"
+    },
+    {
+      "Symbol": "KEYS",
+      "Name": "Keysight Technologies",
+      "Category": "Technology",
+      "SubCategory": "Hardware",
+      "1W": {
+        "RETURN": -1.71,
+        "TREND": -77.8,
+        "ACCELERATION": 32.83,
+        "QUALITY": 0.4468,
+        "SHARPE": -2.41,
+        "SORTINO": -2.72,
+        "STABILITY": -10
+      },
+      "2W": {
+        "RETURN": 1.91,
+        "TREND": 553.7,
+        "ACCELERATION": -169.46,
+        "QUALITY": 0.3779,
+        "SHARPE": 1.13,
+        "SORTINO": 1.6,
+        "STABILITY": 10
+      },
+      "1M": {
+        "RETURN": 8.47,
+        "TREND": 17.56,
+        "ACCELERATION": 317.25,
+        "QUALITY": 0.0098,
+        "SHARPE": 1.78,
+        "SORTINO": 3.17,
+        "STABILITY": 8.22
+      },
+      "3M": {
+        "RETURN": -10.83,
+        "TREND": -65.63,
+        "ACCELERATION": -136.78,
+        "QUALITY": 0.5234,
+        "SHARPE": -0.5,
+        "SORTINO": -0.68,
+        "STABILITY": -0.88
+      },
+      "6M": {
+        "RETURN": -10.94,
+        "TREND": -22.03,
+        "ACCELERATION": -85.72,
+        "QUALITY": 0.179,
+        "SHARPE": -0.18,
+        "SORTINO": -0.24,
+        "STABILITY": -0.28
+      },
+      "12M": {
+        "RETURN": 40.23,
+        "TREND": 50.85,
+        "ACCELERATION": -162.1,
+        "QUALITY": 0.4221,
+        "SHARPE": 0.92,
+        "SORTINO": 1.38,
+        "STABILITY": 1.4
+      },
+      "MomentumScore": null,
+      "MomentumReason": "ma_2w_le_1m",
+      "MeanRevScore": null,
+      "MeanRevReason": "high_volatility"
+    },
+    {
       "Symbol": "JNJ",
       "Name": "Johnson & Johnson",
       "Category": "Healthcare",
@@ -9436,14 +9814,68 @@
       "MeanRevReason": null
     },
     {
-      "Symbol": "BK",
+      "Symbol": "BNY",
       "Name": "Bank of NY Mellon",
       "Category": "Financials",
       "SubCategory": "Custody",
+      "1W": {
+        "RETURN": -2.56,
+        "TREND": -86.73,
+        "ACCELERATION": 329.48,
+        "QUALITY": 0.6527,
+        "SHARPE": -4.65,
+        "SORTINO": -10,
+        "STABILITY": -10
+      },
+      "2W": {
+        "RETURN": 0.86,
+        "TREND": -6.95,
+        "ACCELERATION": -362.18,
+        "QUALITY": 0.0038,
+        "SHARPE": 0.99,
+        "SORTINO": 2.65,
+        "STABILITY": 5.02
+      },
+      "1M": {
+        "RETURN": -0.43,
+        "TREND": -31.86,
+        "ACCELERATION": 109.6,
+        "QUALITY": 0.2075,
+        "SHARPE": -0.08,
+        "SORTINO": -0.18,
+        "STABILITY": -0.25
+      },
+      "3M": {
+        "RETURN": -9.1,
+        "TREND": -10.01,
+        "ACCELERATION": 95.28,
+        "QUALITY": 0.0532,
+        "SHARPE": -1.56,
+        "SORTINO": -2.55,
+        "STABILITY": -2.31
+      },
+      "6M": {
+        "RETURN": 3.53,
+        "TREND": -5.06,
+        "ACCELERATION": -73.46,
+        "QUALITY": 0.0263,
+        "SHARPE": 0.42,
+        "SORTINO": 0.7,
+        "STABILITY": 0.58
+      },
+      "12M": {
+        "RETURN": 31.28,
+        "TREND": 42.51,
+        "ACCELERATION": -45.59,
+        "QUALITY": 0.7305,
+        "SHARPE": 1.31,
+        "SORTINO": 2.1,
+        "STABILITY": 1.81
+      },
       "MomentumScore": null,
-      "MomentumReason": "insufficient_data",
+      "MomentumReason": "ma_2w_le_1m",
       "MeanRevScore": null,
-      "MeanRevReason": "insufficient_data"
+      "MeanRevReason": "not_oversold"
     },
     {
       "Symbol": "CME",
@@ -13670,26 +14102,6 @@
       "MeanRevReason": "high_volatility"
     },
     {
-      "Symbol": "EA",
-      "Name": "Electronic Arts",
-      "Category": "Communication",
-      "SubCategory": "Gaming",
-      "MomentumScore": null,
-      "MomentumReason": "insufficient_data",
-      "MeanRevScore": null,
-      "MeanRevReason": "insufficient_data"
-    },
-    {
-      "Symbol": "WBD",
-      "Name": "Warner Bros. Discovery",
-      "Category": "Communication",
-      "SubCategory": "Entertainment",
-      "MomentumScore": null,
-      "MomentumReason": "insufficient_data",
-      "MeanRevScore": null,
-      "MeanRevReason": "insufficient_data"
-    },
-    {
       "Symbol": "TTWO",
       "Name": "Take-Two Interactive",
       "Category": "Communication",
@@ -13752,6 +14164,326 @@
       "MomentumReason": "dd_1m_high",
       "MeanRevScore": null,
       "MeanRevReason": "high_volatility"
+    },
+    {
+      "Symbol": "FOXA",
+      "Name": "Fox Corp.",
+      "Category": "Communication",
+      "SubCategory": "Entertainment",
+      "1W": {
+        "RETURN": 4.38,
+        "TREND": 841.43,
+        "ACCELERATION": 652.43,
+        "QUALITY": 0.6534,
+        "SHARPE": 9.35,
+        "SORTINO": 10,
+        "STABILITY": 10
+      },
+      "2W": {
+        "RETURN": 10.97,
+        "TREND": 942.49,
+        "ACCELERATION": -8.47,
+        "QUALITY": 0.9093,
+        "SHARPE": 13.01,
+        "SORTINO": 10,
+        "STABILITY": 10
+      },
+      "1M": {
+        "RETURN": 6.59,
+        "TREND": 35.19,
+        "ACCELERATION": 375.07,
+        "QUALITY": 0.0683,
+        "SHARPE": 2.64,
+        "SORTINO": 4.93,
+        "STABILITY": 10
+      },
+      "3M": {
+        "RETURN": 11.23,
+        "TREND": 24.87,
+        "ACCELERATION": 46.92,
+        "QUALITY": 0.2258,
+        "SHARPE": 1.47,
+        "SORTINO": 3.56,
+        "STABILITY": 4.51
+      },
+      "6M": {
+        "RETURN": 4.43,
+        "TREND": 55.02,
+        "ACCELERATION": -83.42,
+        "QUALITY": 0.4555,
+        "SHARPE": 0.42,
+        "SORTINO": 0.51,
+        "STABILITY": 0.62
+      },
+      "12M": {
+        "RETURN": 4.82,
+        "TREND": -2.64,
+        "ACCELERATION": 72.17,
+        "QUALITY": 0.0067,
+        "SHARPE": 0.31,
+        "SORTINO": 0.39,
+        "STABILITY": 0.32
+      },
+      "MomentumScore": null,
+      "MomentumReason": "ma_2w_le_1m",
+      "MeanRevScore": null,
+      "MeanRevReason": "not_oversold"
+    },
+    {
+      "Symbol": "NWSA",
+      "Name": "News Corp.",
+      "Category": "Communication",
+      "SubCategory": "Entertainment",
+      "1W": {
+        "RETURN": 5.09,
+        "TREND": 956.9,
+        "ACCELERATION": 367.86,
+        "QUALITY": 0.8588,
+        "SHARPE": 16.9,
+        "SORTINO": 0,
+        "STABILITY": 10
+      },
+      "2W": {
+        "RETURN": 6.24,
+        "TREND": 131.2,
+        "ACCELERATION": 134.19,
+        "QUALITY": 0.4549,
+        "SHARPE": 8.08,
+        "SORTINO": 10,
+        "STABILITY": 10
+      },
+      "1M": {
+        "RETURN": 2.54,
+        "TREND": -15.83,
+        "ACCELERATION": 205.08,
+        "QUALITY": 0.0498,
+        "SHARPE": 1.36,
+        "SORTINO": 2.39,
+        "STABILITY": 4.62
+      },
+      "3M": {
+        "RETURN": -8.61,
+        "TREND": -46.39,
+        "ACCELERATION": -145.65,
+        "QUALITY": 0.5424,
+        "SHARPE": -0.81,
+        "SORTINO": -0.78,
+        "STABILITY": -1.51
+      },
+      "6M": {
+        "RETURN": -0.18,
+        "TREND": 7.57,
+        "ACCELERATION": -145.81,
+        "QUALITY": 0.0269,
+        "SHARPE": 0.15,
+        "SORTINO": 0.17,
+        "STABILITY": 0.26
+      },
+      "12M": {
+        "RETURN": 4.7,
+        "TREND": 18.48,
+        "ACCELERATION": 3.85,
+        "QUALITY": 0.3979,
+        "SHARPE": 0.31,
+        "SORTINO": 0.35,
+        "STABILITY": 0.46
+      },
+      "MomentumScore": null,
+      "MomentumReason": "ma_2w_le_1m",
+      "MeanRevScore": null,
+      "MeanRevReason": "high_volatility"
+    },
+    {
+      "Symbol": "LYV",
+      "Name": "Live Nation Entertainment",
+      "Category": "Communication",
+      "SubCategory": "Entertainment",
+      "1W": {
+        "RETURN": 1.72,
+        "TREND": 122.04,
+        "ACCELERATION": 25.3,
+        "QUALITY": 0.7598,
+        "SHARPE": 7.72,
+        "SORTINO": 10,
+        "STABILITY": 10
+      },
+      "2W": {
+        "RETURN": 6.34,
+        "TREND": 449.0,
+        "ACCELERATION": 16.41,
+        "QUALITY": 0.875,
+        "SHARPE": 8.88,
+        "SORTINO": 10,
+        "STABILITY": 10
+      },
+      "1M": {
+        "RETURN": 9.76,
+        "TREND": 189.81,
+        "ACCELERATION": 159.64,
+        "QUALITY": 0.7803,
+        "SHARPE": 4.95,
+        "SORTINO": 10,
+        "STABILITY": 10
+      },
+      "3M": {
+        "RETURN": 13.15,
+        "TREND": 56.07,
+        "ACCELERATION": 58.57,
+        "QUALITY": 0.7787,
+        "SHARPE": 2.51,
+        "SORTINO": 4.65,
+        "STABILITY": 10
+      },
+      "6M": {
+        "RETURN": 18.25,
+        "TREND": 1.62,
+        "ACCELERATION": 25.66,
+        "QUALITY": 0.0044,
+        "SHARPE": 1.55,
+        "SORTINO": 2.62,
+        "STABILITY": 3.16
+      },
+      "12M": {
+        "RETURN": 38.05,
+        "TREND": 29.82,
+        "ACCELERATION": -33.46,
+        "QUALITY": 0.7499,
+        "SHARPE": 1.29,
+        "SORTINO": 2.21,
+        "STABILITY": 2.98
+      },
+      "MomentumScore": null,
+      "MomentumReason": "dd_1m_high",
+      "MeanRevScore": null,
+      "MeanRevReason": "not_oversold"
+    },
+    {
+      "Symbol": "OMC",
+      "Name": "Omnicom Group",
+      "Category": "Communication",
+      "SubCategory": "Entertainment",
+      "1W": {
+        "RETURN": 3.65,
+        "TREND": 450.25,
+        "ACCELERATION": 99.39,
+        "QUALITY": 0.8671,
+        "SHARPE": 12.02,
+        "SORTINO": 0,
+        "STABILITY": 10
+      },
+      "2W": {
+        "RETURN": 8.7,
+        "TREND": 474.37,
+        "ACCELERATION": -93.09,
+        "QUALITY": 0.8626,
+        "SHARPE": 10.61,
+        "SORTINO": 10,
+        "STABILITY": 10
+      },
+      "1M": {
+        "RETURN": 9.9,
+        "TREND": 166.32,
+        "ACCELERATION": 230.36,
+        "QUALITY": 0.6332,
+        "SHARPE": 4.82,
+        "SORTINO": 6.98,
+        "STABILITY": 10
+      },
+      "3M": {
+        "RETURN": 22.47,
+        "TREND": 147.88,
+        "ACCELERATION": 100.53,
+        "QUALITY": 0.8064,
+        "SHARPE": 3.15,
+        "SORTINO": 6.81,
+        "STABILITY": 10
+      },
+      "6M": {
+        "RETURN": 28.15,
+        "TREND": 31.38,
+        "ACCELERATION": 19.8,
+        "QUALITY": 0.3317,
+        "SHARPE": 1.69,
+        "SORTINO": 2.64,
+        "STABILITY": 3.36
+      },
+      "12M": {
+        "RETURN": 34.61,
+        "TREND": 15.63,
+        "ACCELERATION": 34.07,
+        "QUALITY": 0.34,
+        "SHARPE": 1.01,
+        "SORTINO": 1.51,
+        "STABILITY": 2.02
+      },
+      "MomentumScore": null,
+      "MomentumReason": "dd_1m_high",
+      "MeanRevScore": null,
+      "MeanRevReason": "not_oversold"
+    },
+    {
+      "Symbol": "MTCH",
+      "Name": "Match Group",
+      "Category": "Communication",
+      "SubCategory": "Entertainment",
+      "1W": {
+        "RETURN": 0.45,
+        "TREND": 73.24,
+        "ACCELERATION": 304.07,
+        "QUALITY": 0.1457,
+        "SHARPE": 0.94,
+        "SORTINO": 0.95,
+        "STABILITY": 10
+      },
+      "2W": {
+        "RETURN": 5.65,
+        "TREND": 207.28,
+        "ACCELERATION": -315.18,
+        "QUALITY": 0.4888,
+        "SHARPE": 4.94,
+        "SORTINO": 8.52,
+        "STABILITY": 10
+      },
+      "1M": {
+        "RETURN": 9.17,
+        "TREND": 108.38,
+        "ACCELERATION": 140.98,
+        "QUALITY": 0.3918,
+        "SHARPE": 3.7,
+        "SORTINO": 8.26,
+        "STABILITY": 10
+      },
+      "3M": {
+        "RETURN": 3.36,
+        "TREND": -8.14,
+        "ACCELERATION": -57.47,
+        "QUALITY": 0.02,
+        "SHARPE": 0.54,
+        "SORTINO": 0.73,
+        "STABILITY": 1.15
+      },
+      "6M": {
+        "RETURN": 23.99,
+        "TREND": 38.84,
+        "ACCELERATION": -72.77,
+        "QUALITY": 0.491,
+        "SHARPE": 1.37,
+        "SORTINO": 1.96,
+        "STABILITY": 2.87
+      },
+      "12M": {
+        "RETURN": 26.23,
+        "TREND": 47.42,
+        "ACCELERATION": 3.73,
+        "QUALITY": 0.8097,
+        "SHARPE": 0.85,
+        "SORTINO": 1.22,
+        "STABILITY": 1.69
+      },
+      "MomentumScore": null,
+      "MomentumReason": "ma_1m_le_3m",
+      "MeanRevScore": null,
+      "MeanRevReason": "not_oversold"
     },
     {
       "Symbol": "NEE",
@@ -14394,6 +15126,198 @@
       "MeanRevReason": "not_oversold"
     },
     {
+      "Symbol": "AEE",
+      "Name": "Ameren Corp.",
+      "Category": "Utilities",
+      "SubCategory": "Electric",
+      "1W": {
+        "RETURN": -1.17,
+        "TREND": -50.86,
+        "ACCELERATION": -170.61,
+        "QUALITY": 0.6679,
+        "SHARPE": -7.2,
+        "SORTINO": -10,
+        "STABILITY": -10
+      },
+      "2W": {
+        "RETURN": -0.22,
+        "TREND": -10.31,
+        "ACCELERATION": -155.96,
+        "QUALITY": 0.0433,
+        "SHARPE": -0.48,
+        "SORTINO": -1.17,
+        "STABILITY": -2.47
+      },
+      "1M": {
+        "RETURN": -0.25,
+        "TREND": 4.65,
+        "ACCELERATION": 27.84,
+        "QUALITY": 0.0188,
+        "SHARPE": -0.17,
+        "SORTINO": -0.26,
+        "STABILITY": -0.79
+      },
+      "3M": {
+        "RETURN": 5.94,
+        "TREND": 82.53,
+        "ACCELERATION": 19.18,
+        "QUALITY": 0.7734,
+        "SHARPE": 1.51,
+        "SORTINO": 2.75,
+        "STABILITY": 4.45
+      },
+      "6M": {
+        "RETURN": 4.98,
+        "TREND": 0.05,
+        "ACCELERATION": 80.76,
+        "QUALITY": 0.0,
+        "SHARPE": 0.64,
+        "SORTINO": 1.06,
+        "STABILITY": 0.72
+      },
+      "12M": {
+        "RETURN": 15.93,
+        "TREND": 8.18,
+        "ACCELERATION": -26.17,
+        "QUALITY": 0.2328,
+        "SHARPE": 0.94,
+        "SORTINO": 1.49,
+        "STABILITY": 1.05
+      },
+      "MomentumScore": null,
+      "MomentumReason": "r2_1m_low",
+      "MeanRevScore": null,
+      "MeanRevReason": "not_oversold"
+    },
+    {
+      "Symbol": "EVRG",
+      "Name": "Evergy Inc.",
+      "Category": "Utilities",
+      "SubCategory": "Electric",
+      "1W": {
+        "RETURN": -1.14,
+        "TREND": -49.7,
+        "ACCELERATION": -384.73,
+        "QUALITY": 0.3453,
+        "SHARPE": -4.36,
+        "SORTINO": -6.68,
+        "STABILITY": -10
+      },
+      "2W": {
+        "RETURN": -0.72,
+        "TREND": -0.14,
+        "ACCELERATION": -82.26,
+        "QUALITY": 0.0,
+        "SHARPE": -1.66,
+        "SORTINO": -2.45,
+        "STABILITY": -8.31
+      },
+      "1M": {
+        "RETURN": -0.5,
+        "TREND": 3.69,
+        "ACCELERATION": 43.76,
+        "QUALITY": 0.0127,
+        "SHARPE": -0.49,
+        "SORTINO": -0.69,
+        "STABILITY": -2.11
+      },
+      "3M": {
+        "RETURN": 7.24,
+        "TREND": 73.02,
+        "ACCELERATION": 2.55,
+        "QUALITY": 0.8282,
+        "SHARPE": 2.07,
+        "SORTINO": 3.46,
+        "STABILITY": 5.96
+      },
+      "6M": {
+        "RETURN": 6.75,
+        "TREND": 6.45,
+        "ACCELERATION": 69.44,
+        "QUALITY": 0.0683,
+        "SHARPE": 0.93,
+        "SORTINO": 1.49,
+        "STABILITY": 1.28
+      },
+      "12M": {
+        "RETURN": 21.87,
+        "TREND": 17.02,
+        "ACCELERATION": -25.78,
+        "QUALITY": 0.617,
+        "SHARPE": 1.31,
+        "SORTINO": 2.21,
+        "STABILITY": 1.89
+      },
+      "MomentumScore": null,
+      "MomentumReason": "r2_1m_low",
+      "MeanRevScore": null,
+      "MeanRevReason": "not_oversold"
+    },
+    {
+      "Symbol": "LNT",
+      "Name": "Alliant Energy",
+      "Category": "Utilities",
+      "SubCategory": "Electric",
+      "1W": {
+        "RETURN": -0.32,
+        "TREND": -15.38,
+        "ACCELERATION": -392.7,
+        "QUALITY": 0.0293,
+        "SHARPE": -1.15,
+        "SORTINO": -2.4,
+        "STABILITY": -8.11
+      },
+      "2W": {
+        "RETURN": -0.03,
+        "TREND": 20.93,
+        "ACCELERATION": -45.07,
+        "QUALITY": 0.1431,
+        "SHARPE": -0.02,
+        "SORTINO": -0.03,
+        "STABILITY": -0.09
+      },
+      "1M": {
+        "RETURN": -0.28,
+        "TREND": 3.57,
+        "ACCELERATION": 87.76,
+        "QUALITY": 0.0084,
+        "SHARPE": -0.17,
+        "SORTINO": -0.26,
+        "STABILITY": -0.76
+      },
+      "3M": {
+        "RETURN": 7.61,
+        "TREND": 93.51,
+        "ACCELERATION": 9.11,
+        "QUALITY": 0.7678,
+        "SHARPE": 1.7,
+        "SORTINO": 3.67,
+        "STABILITY": 5.14
+      },
+      "6M": {
+        "RETURN": 1.67,
+        "TREND": -7.95,
+        "ACCELERATION": 109.71,
+        "QUALITY": 0.0538,
+        "SHARPE": 0.27,
+        "SORTINO": 0.5,
+        "STABILITY": 0.27
+      },
+      "12M": {
+        "RETURN": 14.09,
+        "TREND": 7.29,
+        "ACCELERATION": -38.48,
+        "QUALITY": 0.1508,
+        "SHARPE": 0.84,
+        "SORTINO": 1.37,
+        "STABILITY": 0.8
+      },
+      "MomentumScore": null,
+      "MomentumReason": "dd_1m_high",
+      "MeanRevScore": null,
+      "MeanRevReason": "not_oversold"
+    },
+    {
       "Symbol": "LIN",
       "Name": "Linde plc",
       "Category": "Materials",
@@ -14842,70 +15766,6 @@
       "MeanRevReason": "not_oversold"
     },
     {
-      "Symbol": "CRH",
-      "Name": "CRH plc",
-      "Category": "Materials",
-      "SubCategory": "Construction",
-      "1W": {
-        "RETURN": -3.25,
-        "TREND": -71.76,
-        "ACCELERATION": -537.86,
-        "QUALITY": 0.3296,
-        "SHARPE": -4.92,
-        "SORTINO": -10,
-        "STABILITY": -10
-      },
-      "2W": {
-        "RETURN": 0.44,
-        "TREND": -16.42,
-        "ACCELERATION": -468.27,
-        "QUALITY": 0.013,
-        "SHARPE": 0.48,
-        "SORTINO": 1.25,
-        "STABILITY": 2.93
-      },
-      "1M": {
-        "RETURN": -1.84,
-        "TREND": 8.88,
-        "ACCELERATION": 185.06,
-        "QUALITY": 0.0064,
-        "SHARPE": -0.45,
-        "SORTINO": -1.21,
-        "STABILITY": -1.7
-      },
-      "3M": {
-        "RETURN": 4.16,
-        "TREND": 79.97,
-        "ACCELERATION": 115.25,
-        "QUALITY": 0.4818,
-        "SHARPE": 0.64,
-        "SORTINO": 1.58,
-        "STABILITY": 2.01
-      },
-      "6M": {
-        "RETURN": -9.89,
-        "TREND": -32.33,
-        "ACCELERATION": 129.27,
-        "QUALITY": 0.4219,
-        "SHARPE": -0.45,
-        "SORTINO": -0.92,
-        "STABILITY": -0.51
-      },
-      "12M": {
-        "RETURN": -21.24,
-        "TREND": -32.07,
-        "ACCELERATION": 1.68,
-        "QUALITY": 0.7761,
-        "SHARPE": -0.52,
-        "SORTINO": -0.99,
-        "STABILITY": -0.46
-      },
-      "MomentumScore": null,
-      "MomentumReason": "dd_1m_high",
-      "MeanRevScore": null,
-      "MeanRevReason": "not_oversold"
-    },
-    {
       "Symbol": "SHW",
       "Name": "Sherwin-Williams",
       "Category": "Materials",
@@ -15096,6 +15956,326 @@
       "MomentumReason": "ma_1m_le_3m",
       "MeanRevScore": null,
       "MeanRevReason": "high_volatility"
+    },
+    {
+      "Symbol": "RS",
+      "Name": "Reliance Inc.",
+      "Category": "Materials",
+      "SubCategory": "Steel",
+      "1W": {
+        "RETURN": -3.38,
+        "TREND": -73.7,
+        "ACCELERATION": -302.14,
+        "QUALITY": 0.4309,
+        "SHARPE": -5.48,
+        "SORTINO": -10,
+        "STABILITY": -10
+      },
+      "2W": {
+        "RETURN": -0.15,
+        "TREND": 34.64,
+        "ACCELERATION": -303.11,
+        "QUALITY": 0.076,
+        "SHARPE": -0.03,
+        "SORTINO": -0.05,
+        "STABILITY": -0.18
+      },
+      "1M": {
+        "RETURN": -0.8,
+        "TREND": -8.52,
+        "ACCELERATION": 121.2,
+        "QUALITY": 0.0163,
+        "SHARPE": -0.22,
+        "SORTINO": -0.35,
+        "STABILITY": -0.77
+      },
+      "3M": {
+        "RETURN": 4.73,
+        "TREND": 51.86,
+        "ACCELERATION": -86.34,
+        "QUALITY": 0.5481,
+        "SHARPE": 0.84,
+        "SORTINO": 1.06,
+        "STABILITY": 2.03
+      },
+      "6M": {
+        "RETURN": 3.26,
+        "TREND": 18.23,
+        "ACCELERATION": 31.11,
+        "QUALITY": 0.3109,
+        "SHARPE": 0.37,
+        "SORTINO": 0.48,
+        "STABILITY": 0.93
+      },
+      "12M": {
+        "RETURN": 46.24,
+        "TREND": 50.92,
+        "ACCELERATION": -31.47,
+        "QUALITY": 0.8118,
+        "SHARPE": 1.6,
+        "SORTINO": 2.24,
+        "STABILITY": 2.17
+      },
+      "MomentumScore": null,
+      "MomentumReason": "ma_2w_le_1m",
+      "MeanRevScore": null,
+      "MeanRevReason": "not_oversold"
+    },
+    {
+      "Symbol": "EMN",
+      "Name": "Eastman Chemical",
+      "Category": "Materials",
+      "SubCategory": "Chemicals",
+      "1W": {
+        "RETURN": -2.31,
+        "TREND": -66.21,
+        "ACCELERATION": -439.15,
+        "QUALITY": 0.4153,
+        "SHARPE": -5.3,
+        "SORTINO": -8.97,
+        "STABILITY": -10
+      },
+      "2W": {
+        "RETURN": -1.83,
+        "TREND": -41.76,
+        "ACCELERATION": -288.17,
+        "QUALITY": 0.238,
+        "SHARPE": -2.08,
+        "SORTINO": -4.15,
+        "STABILITY": -9.21
+      },
+      "1M": {
+        "RETURN": -7.56,
+        "TREND": -66.7,
+        "ACCELERATION": 174.7,
+        "QUALITY": 0.6567,
+        "SHARPE": -3.16,
+        "SORTINO": -4.81,
+        "STABILITY": -7.76
+      },
+      "3M": {
+        "RETURN": -11.77,
+        "TREND": -27.07,
+        "ACCELERATION": -41.94,
+        "QUALITY": 0.4208,
+        "SHARPE": -1.83,
+        "SORTINO": -3.32,
+        "STABILITY": -3.47
+      },
+      "6M": {
+        "RETURN": -16.39,
+        "TREND": -24.18,
+        "ACCELERATION": -47.27,
+        "QUALITY": 0.5215,
+        "SHARPE": -1.16,
+        "SORTINO": -1.86,
+        "STABILITY": -1.53
+      },
+      "12M": {
+        "RETURN": 1.61,
+        "TREND": -4.14,
+        "ACCELERATION": -59.18,
+        "QUALITY": 0.0351,
+        "SHARPE": 0.2,
+        "SORTINO": 0.36,
+        "STABILITY": 0.25
+      },
+      "MomentumScore": null,
+      "MomentumReason": "ma_2w_le_1m",
+      "MeanRevScore": null,
+      "MeanRevReason": "not_oversold"
+    },
+    {
+      "Symbol": "AVY",
+      "Name": "Avery Dennison",
+      "Category": "Materials",
+      "SubCategory": "Chemicals",
+      "1W": {
+        "RETURN": -0.39,
+        "TREND": -12.33,
+        "ACCELERATION": -180.14,
+        "QUALITY": 0.0644,
+        "SHARPE": -2.42,
+        "SORTINO": -3.64,
+        "STABILITY": -10
+      },
+      "2W": {
+        "RETURN": 0.1,
+        "TREND": -33.21,
+        "ACCELERATION": -190.04,
+        "QUALITY": 0.1641,
+        "SHARPE": 0.21,
+        "SORTINO": 0.39,
+        "STABILITY": 1.11
+      },
+      "1M": {
+        "RETURN": -0.79,
+        "TREND": -3.87,
+        "ACCELERATION": 29.94,
+        "QUALITY": 0.006,
+        "SHARPE": -0.4,
+        "SORTINO": -0.69,
+        "STABILITY": -1.84
+      },
+      "3M": {
+        "RETURN": 9.14,
+        "TREND": 72.79,
+        "ACCELERATION": -14.3,
+        "QUALITY": 0.7737,
+        "SHARPE": 1.82,
+        "SORTINO": 3.72,
+        "STABILITY": 6.23
+      },
+      "6M": {
+        "RETURN": 16.96,
+        "TREND": 41.31,
+        "ACCELERATION": -5.2,
+        "QUALITY": 0.7025,
+        "SHARPE": 1.42,
+        "SORTINO": 2.82,
+        "STABILITY": 3.99
+      },
+      "12M": {
+        "RETURN": 5.12,
+        "TREND": -0.22,
+        "ACCELERATION": 71.55,
+        "QUALITY": 0.0001,
+        "SHARPE": 0.33,
+        "SORTINO": 0.64,
+        "STABILITY": 0.36
+      },
+      "MomentumScore": null,
+      "MomentumReason": "dd_1m_high",
+      "MeanRevScore": null,
+      "MeanRevReason": "not_oversold"
+    },
+    {
+      "Symbol": "AMCR",
+      "Name": "Amcor plc",
+      "Category": "Materials",
+      "SubCategory": "Chemicals",
+      "1W": {
+        "RETURN": -2.12,
+        "TREND": -43.58,
+        "ACCELERATION": -344.37,
+        "QUALITY": 0.165,
+        "SHARPE": -4.92,
+        "SORTINO": -10,
+        "STABILITY": -10
+      },
+      "2W": {
+        "RETURN": 2.64,
+        "TREND": 34.31,
+        "ACCELERATION": -451.13,
+        "QUALITY": 0.0423,
+        "SHARPE": 2.5,
+        "SORTINO": 6.7,
+        "STABILITY": 10
+      },
+      "1M": {
+        "RETURN": -0.58,
+        "TREND": 49.98,
+        "ACCELERATION": 184.8,
+        "QUALITY": 0.1615,
+        "SHARPE": -0.16,
+        "SORTINO": -0.3,
+        "STABILITY": -0.65
+      },
+      "3M": {
+        "RETURN": 3.43,
+        "TREND": 42.24,
+        "ACCELERATION": -63.01,
+        "QUALITY": 0.3668,
+        "SHARPE": 0.63,
+        "SORTINO": 0.91,
+        "STABILITY": 1.26
+      },
+      "6M": {
+        "RETURN": 16.53,
+        "TREND": 15.23,
+        "ACCELERATION": -32.36,
+        "QUALITY": 0.1685,
+        "SHARPE": 1.2,
+        "SORTINO": 1.99,
+        "STABILITY": 2.51
+      },
+      "12M": {
+        "RETURN": 12.31,
+        "TREND": 11.65,
+        "ACCELERATION": 39.3,
+        "QUALITY": 0.1708,
+        "SHARPE": 0.52,
+        "SORTINO": 0.87,
+        "STABILITY": 0.64
+      },
+      "MomentumScore": null,
+      "MomentumReason": "dd_1m_high",
+      "MeanRevScore": null,
+      "MeanRevReason": "not_oversold"
+    },
+    {
+      "Symbol": "PKG",
+      "Name": "Packaging Corp. of America",
+      "Category": "Materials",
+      "SubCategory": "Chemicals",
+      "1W": {
+        "RETURN": -1.0,
+        "TREND": -9.29,
+        "ACCELERATION": -40.61,
+        "QUALITY": 0.0121,
+        "SHARPE": -2.76,
+        "SORTINO": -4.05,
+        "STABILITY": -10
+      },
+      "2W": {
+        "RETURN": 2.98,
+        "TREND": 40.71,
+        "ACCELERATION": -407.06,
+        "QUALITY": 0.0717,
+        "SHARPE": 3.35,
+        "SORTINO": 6.17,
+        "STABILITY": 10
+      },
+      "1M": {
+        "RETURN": -1.9,
+        "TREND": -26.12,
+        "ACCELERATION": 219.69,
+        "QUALITY": 0.1158,
+        "SHARPE": -0.91,
+        "SORTINO": -1.52,
+        "STABILITY": -2.59
+      },
+      "3M": {
+        "RETURN": 8.48,
+        "TREND": 41.51,
+        "ACCELERATION": -49.35,
+        "QUALITY": 0.4274,
+        "SHARPE": 1.52,
+        "SORTINO": 2.56,
+        "STABILITY": 3.65
+      },
+      "6M": {
+        "RETURN": 9.17,
+        "TREND": 13.28,
+        "ACCELERATION": -0.5,
+        "QUALITY": 0.175,
+        "SHARPE": 0.79,
+        "SORTINO": 1.4,
+        "STABILITY": 1.8
+      },
+      "12M": {
+        "RETURN": 26.54,
+        "TREND": 21.45,
+        "ACCELERATION": 6.04,
+        "QUALITY": 0.5875,
+        "SHARPE": 0.98,
+        "SORTINO": 1.66,
+        "STABILITY": 1.59
+      },
+      "MomentumScore": null,
+      "MomentumReason": "ma_2w_le_1m",
+      "MeanRevScore": null,
+      "MeanRevReason": "not_oversold"
     },
     {
       "Symbol": "AMT",
@@ -15734,6 +16914,326 @@
       },
       "MomentumScore": null,
       "MomentumReason": "ma_2w_le_1m",
+      "MeanRevScore": null,
+      "MeanRevReason": "not_oversold"
+    },
+    {
+      "Symbol": "MAA",
+      "Name": "Mid-America Apartment",
+      "Category": "Real Estate",
+      "SubCategory": "REITs",
+      "1W": {
+        "RETURN": 0.55,
+        "TREND": 25.6,
+        "ACCELERATION": -285.79,
+        "QUALITY": 0.0764,
+        "SHARPE": 2.12,
+        "SORTINO": 0,
+        "STABILITY": 10
+      },
+      "2W": {
+        "RETURN": 3.26,
+        "TREND": 66.33,
+        "ACCELERATION": -136.44,
+        "QUALITY": 0.3227,
+        "SHARPE": 4.63,
+        "SORTINO": 7.57,
+        "STABILITY": 10
+      },
+      "1M": {
+        "RETURN": -1.72,
+        "TREND": -12.72,
+        "ACCELERATION": 182.67,
+        "QUALITY": 0.0515,
+        "SHARPE": -1.18,
+        "SORTINO": -2.11,
+        "STABILITY": -3.6
+      },
+      "3M": {
+        "RETURN": -7.09,
+        "TREND": -8.15,
+        "ACCELERATION": 22.55,
+        "QUALITY": 0.0755,
+        "SHARPE": -1.38,
+        "SORTINO": -2.51,
+        "STABILITY": -3.02
+      },
+      "6M": {
+        "RETURN": -13.74,
+        "TREND": -31.55,
+        "ACCELERATION": 13.2,
+        "QUALITY": 0.7974,
+        "SHARPE": -1.43,
+        "SORTINO": -2.44,
+        "STABILITY": -1.48
+      },
+      "12M": {
+        "RETURN": -6.84,
+        "TREND": -7.98,
+        "ACCELERATION": -29.46,
+        "QUALITY": 0.2288,
+        "SHARPE": -0.26,
+        "SORTINO": -0.45,
+        "STABILITY": -0.27
+      },
+      "MomentumScore": null,
+      "MomentumReason": "ma_2w_le_1m",
+      "MeanRevScore": null,
+      "MeanRevReason": "not_oversold"
+    },
+    {
+      "Symbol": "UDR",
+      "Name": "UDR Inc.",
+      "Category": "Real Estate",
+      "SubCategory": "REITs",
+      "1W": {
+        "RETURN": 1.63,
+        "TREND": 148.09,
+        "ACCELERATION": -468.72,
+        "QUALITY": 0.3871,
+        "SHARPE": 5.33,
+        "SORTINO": 10,
+        "STABILITY": 10
+      },
+      "2W": {
+        "RETURN": 3.22,
+        "TREND": 122.85,
+        "ACCELERATION": -27.7,
+        "QUALITY": 0.5963,
+        "SHARPE": 5.03,
+        "SORTINO": 10,
+        "STABILITY": 10
+      },
+      "1M": {
+        "RETURN": 1.09,
+        "TREND": 26.91,
+        "ACCELERATION": 153.11,
+        "QUALITY": 0.1896,
+        "SHARPE": 0.93,
+        "SORTINO": 1.39,
+        "STABILITY": 4.17
+      },
+      "3M": {
+        "RETURN": 5.33,
+        "TREND": 50.94,
+        "ACCELERATION": 33.14,
+        "QUALITY": 0.6625,
+        "SHARPE": 1.22,
+        "SORTINO": 2.29,
+        "STABILITY": 4.04
+      },
+      "6M": {
+        "RETURN": -4.59,
+        "TREND": -19.79,
+        "ACCELERATION": 67.52,
+        "QUALITY": 0.369,
+        "SHARPE": -0.39,
+        "SORTINO": -0.62,
+        "STABILITY": -0.41
+      },
+      "12M": {
+        "RETURN": 9.33,
+        "TREND": 2.64,
+        "ACCELERATION": -28.15,
+        "QUALITY": 0.024,
+        "SHARPE": 0.54,
+        "SORTINO": 0.88,
+        "STABILITY": 0.6
+      },
+      "MomentumScore": null,
+      "MomentumReason": "dd_1m_high",
+      "MeanRevScore": null,
+      "MeanRevReason": "not_oversold"
+    },
+    {
+      "Symbol": "VICI",
+      "Name": "VICI Properties",
+      "Category": "Real Estate",
+      "SubCategory": "REITs",
+      "1W": {
+        "RETURN": -0.86,
+        "TREND": -23.82,
+        "ACCELERATION": -185.32,
+        "QUALITY": 0.14,
+        "SHARPE": -3.47,
+        "SORTINO": -9.18,
+        "STABILITY": -10
+      },
+      "2W": {
+        "RETURN": 0.46,
+        "TREND": -27.11,
+        "ACCELERATION": -151.48,
+        "QUALITY": 0.1114,
+        "SHARPE": 0.64,
+        "SORTINO": 1.19,
+        "STABILITY": 3.96
+      },
+      "1M": {
+        "RETURN": -2.1,
+        "TREND": -20.25,
+        "ACCELERATION": 56.21,
+        "QUALITY": 0.2021,
+        "SHARPE": -1.43,
+        "SORTINO": -2.9,
+        "STABILITY": -6.06
+      },
+      "3M": {
+        "RETURN": -1.89,
+        "TREND": 25.85,
+        "ACCELERATION": 56.27,
+        "QUALITY": 0.2689,
+        "SHARPE": -0.24,
+        "SORTINO": -0.55,
+        "STABILITY": -0.63
+      },
+      "6M": {
+        "RETURN": -10.24,
+        "TREND": -20.98,
+        "ACCELERATION": 44.9,
+        "QUALITY": 0.4935,
+        "SHARPE": -0.89,
+        "SORTINO": -1.69,
+        "STABILITY": -1.06
+      },
+      "12M": {
+        "RETURN": -6.34,
+        "TREND": -13.73,
+        "ACCELERATION": -28.37,
+        "QUALITY": 0.5633,
+        "SHARPE": -0.23,
+        "SORTINO": -0.39,
+        "STABILITY": -0.21
+      },
+      "MomentumScore": null,
+      "MomentumReason": "ma_2w_le_1m",
+      "MeanRevScore": null,
+      "MeanRevReason": "not_oversold"
+    },
+    {
+      "Symbol": "VMRK",
+      "Name": "Vivmark Residential",
+      "Category": "Real Estate",
+      "SubCategory": "REITs",
+      "1W": {
+        "RETURN": 2.26,
+        "TREND": 214.28,
+        "ACCELERATION": -378.39,
+        "QUALITY": 0.5637,
+        "SHARPE": 7.06,
+        "SORTINO": 10,
+        "STABILITY": 10
+      },
+      "2W": {
+        "RETURN": 3.39,
+        "TREND": 92.57,
+        "ACCELERATION": -48.05,
+        "QUALITY": 0.4884,
+        "SHARPE": 4.9,
+        "SORTINO": 10,
+        "STABILITY": 10
+      },
+      "1M": {
+        "RETURN": 0.23,
+        "TREND": 15.63,
+        "ACCELERATION": 184.07,
+        "QUALITY": 0.0554,
+        "SHARPE": 0.24,
+        "SORTINO": 0.6,
+        "STABILITY": 0.78
+      },
+      "3M": {
+        "RETURN": 2.25,
+        "TREND": 29.65,
+        "ACCELERATION": 72.51,
+        "QUALITY": 0.3437,
+        "SHARPE": 0.53,
+        "SORTINO": 0.78,
+        "STABILITY": 1.12
+      },
+      "6M": {
+        "RETURN": -1.07,
+        "TREND": -12.23,
+        "ACCELERATION": 35.16,
+        "QUALITY": 0.2372,
+        "SHARPE": 0.0,
+        "SORTINO": 0.0,
+        "STABILITY": 0.0
+      },
+      "12M": {
+        "RETURN": 12.51,
+        "TREND": 9.86,
+        "ACCELERATION": -30.73,
+        "QUALITY": 0.3022,
+        "SHARPE": 0.67,
+        "SORTINO": 1.07,
+        "STABILITY": 0.94
+      },
+      "MomentumScore": null,
+      "MomentumReason": "dd_1m_high",
+      "MeanRevScore": null,
+      "MeanRevReason": "not_oversold"
+    },
+    {
+      "Symbol": "CBRE",
+      "Name": "CBRE Group",
+      "Category": "Real Estate",
+      "SubCategory": "REITs",
+      "1W": {
+        "RETURN": 1.71,
+        "TREND": 114.15,
+        "ACCELERATION": 357.77,
+        "QUALITY": 0.4217,
+        "SHARPE": 6.74,
+        "SORTINO": 10,
+        "STABILITY": 10
+      },
+      "2W": {
+        "RETURN": 7.3,
+        "TREND": 113.86,
+        "ACCELERATION": -361.85,
+        "QUALITY": 0.2244,
+        "SHARPE": 7.02,
+        "SORTINO": 10,
+        "STABILITY": 10
+      },
+      "1M": {
+        "RETURN": 2.45,
+        "TREND": 40.21,
+        "ACCELERATION": 255.01,
+        "QUALITY": 0.1079,
+        "SHARPE": 1.24,
+        "SORTINO": 2.68,
+        "STABILITY": 3.89
+      },
+      "3M": {
+        "RETURN": -0.61,
+        "TREND": -6.2,
+        "ACCELERATION": 122.78,
+        "QUALITY": 0.0162,
+        "SHARPE": 0.09,
+        "SORTINO": 0.17,
+        "STABILITY": 0.21
+      },
+      "6M": {
+        "RETURN": 2.01,
+        "TREND": -12.45,
+        "ACCELERATION": -60.92,
+        "QUALITY": 0.1319,
+        "SHARPE": 0.28,
+        "SORTINO": 0.54,
+        "STABILITY": 0.45
+      },
+      "12M": {
+        "RETURN": -13.7,
+        "TREND": -16.81,
+        "ACCELERATION": 38.14,
+        "QUALITY": 0.4024,
+        "SHARPE": -0.24,
+        "SORTINO": -0.34,
+        "STABILITY": -0.29
+      },
+      "MomentumScore": null,
+      "MomentumReason": "dd_1m_high",
       "MeanRevScore": null,
       "MeanRevReason": "not_oversold"
     }
@@ -16948,7 +18448,7 @@
         "Sector": "Utilities",
         "AvgScore": 36.7,
         "StockCount": 3,
-        "TotalStocks": 10,
+        "TotalStocks": 13,
         "Disqualified": false,
         "Reason": null
       },
@@ -16956,7 +18456,7 @@
         "Sector": "Communication",
         "AvgScore": null,
         "StockCount": 0,
-        "TotalStocks": 10,
+        "TotalStocks": 13,
         "Disqualified": false,
         "Reason": null
       },
@@ -17004,7 +18504,7 @@
         "Sector": "Materials",
         "AvgScore": null,
         "StockCount": 0,
-        "TotalStocks": 11,
+        "TotalStocks": 15,
         "Disqualified": false,
         "Reason": null
       },
@@ -17012,7 +18512,7 @@
         "Sector": "Real Estate",
         "AvgScore": null,
         "StockCount": 0,
-        "TotalStocks": 10,
+        "TotalStocks": 15,
         "Disqualified": false,
         "Reason": null
       },
@@ -17020,7 +18520,7 @@
         "Sector": "Technology",
         "AvgScore": null,
         "StockCount": 0,
-        "TotalStocks": 24,
+        "TotalStocks": 27,
         "Disqualified": false,
         "Reason": null
       }
@@ -17147,7 +18647,7 @@
         "Sector": "Technology",
         "AvgScore": 86.7,
         "StockCount": 2,
-        "TotalStocks": 24,
+        "TotalStocks": 27,
         "Disqualified": false,
         "Reason": null
       },
@@ -17163,7 +18663,7 @@
         "Sector": "Communication",
         "AvgScore": 33.3,
         "StockCount": 1,
-        "TotalStocks": 10,
+        "TotalStocks": 13,
         "Disqualified": false,
         "Reason": null
       },
@@ -17211,7 +18711,7 @@
         "Sector": "Materials",
         "AvgScore": null,
         "StockCount": 0,
-        "TotalStocks": 11,
+        "TotalStocks": 15,
         "Disqualified": false,
         "Reason": null
       },
@@ -17219,7 +18719,7 @@
         "Sector": "Real Estate",
         "AvgScore": null,
         "StockCount": 0,
-        "TotalStocks": 10,
+        "TotalStocks": 15,
         "Disqualified": false,
         "Reason": null
       }
