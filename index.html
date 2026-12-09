@@ -1050,8 +1050,8 @@ Sentiment scores are AI-generated from news headlines and may not reflect actual
 <h4>RISK SCORE <span class="score-range neg">-5 to +3</span></h4>
 <p>Measures market fear and financial stress:</p>
 <ul>
-<li><strong>VXX (Volatility):</strong> >55 = Panic (-2/-1), 40-55 = Elevated (-1/0), <30 = Calm (+1)</li>
-<li><strong>HYG/LQD (Credit):</strong> <0.85 = Stress (-2/-1), >0.90 = Healthy (+1)</li>
+<li><strong>VIX (Volatility):</strong> >30 = Panic (-2 rising / -1 falling), 20-30 = Elevated (-1 rising / 0 falling), 15-20 = Neutral (0), <15 = Calm (+1)</li>
+<li><strong>HYG/IEF (Credit):</strong> 1M change <-1% = Stress (-2 if 1W falling / -1), 1M >+1% = Healthy (+1), else Neutral (0)</li>
 <li><strong>SPY/TLT (Stocks vs Bonds):</strong> 1W >+2% = Risk-On (+1), 1W <-2% = Risk-Off (-1)</li>
 </ul>
 <p class="how-note">↑ Arrow = worsening, ↓ Arrow = improving</p>
@@ -1136,7 +1136,7 @@ var GLOSS = {
   "SHARPE": {"title": "Sharpe Ratio", "desc": "Risk-adjusted return.", "example": "2.0 = Good risk/reward"},
   "SORTINO": {"title": "Sortino Ratio", "desc": "Downside risk-adjusted return.", "example": "Higher = Better"},
   "STABILITY": {"title": "Stability (Calmar)", "desc": "Return vs max drawdown.", "example": "3.0 = 3x return vs drawdown"},
-  "RISK_SCORE": {"title": "Risk Score", "desc": "Market fear and financial stress indicator. Range: -5 to +3.", "formula": "VXX (fear): -2 to +1 | SPY/TLT (stocks vs bonds): -1 to +1 | HYG/LQD (credit): -2 to +1", "example": "Negative = Risk stress, Positive = Risk appetite"},
+  "RISK_SCORE": {"title": "Risk Score", "desc": "Market fear and financial stress indicator. Range: -5 to +3.", "formula": "VIX (fear): -2 to +1 | SPY/TLT (stocks vs bonds): -1 to +1 | HYG/IEF (credit): -2 to +1", "example": "Negative = Risk stress, Positive = Risk appetite"},
   "CYCLE_SCORE": {"title": "Cycle Score", "desc": "Economic cycle indicator. Range: -2 to +2.", "formula": "XLY/XLP (consumer): -1 to +1 | CPER/GLD (industrial): -1 to +1", "example": "Positive = Expansion, Negative = Contraction"},
   "REGIME": {"title": "Market Regime", "desc": "Overall market condition based on Risk Score, Cycle Score, and Breadth combination.", "example": "RISK-ON = Favor equities, RISK-OFF = Favor bonds, ROTATION = Be selective"},
   "REGIME_RISK_ON": {"title": "RISK-ON Regime", "desc": "Risk appetite positive. Favor equities and cyclicals.", "formula": "Risk ≥0 + Cycle ≥0 + Breadth mixed/strong (≥5/11). Weak breadth blocks RISK-ON.", "example": "Risk 0, Cycle +1, Breadth 6/11 = RISK-ON"},
@@ -1145,12 +1145,21 @@ var GLOSS = {
   "REGIME_CAUTION": {"title": "CAUTION Regime", "desc": "Conflicting signals requiring caution. Reduce risk gradually.", "formula": "Either: (1) Positive signals + weak breadth (≤4/11), OR (2) Negative risk + strong breadth (≥7/11)", "example": "Risk +1, Cycle +1, Breadth 3/11 = CAUTION (narrow rally)"},
   "REGIME_NEUTRAL": {"title": "NEUTRAL Regime", "desc": "No clear direction. Mixed or all-neutral signals.", "formula": "Risk/Cycle conflicting (one positive, one negative), OR all signals neutral", "example": "Risk +1, Cycle -1, Breadth 5/11 = NEUTRAL (conflicting)"},
   "BREADTH": {"title": "Sector Breadth", "desc": "Market participation indicator. Score: +1 (strong), 0 (mixed), -1 (weak).", "formula": "≥7/11 positive = +1 (Strong, blocks RISK-OFF) | 5-6/11 = 0 (Mixed) | ≤4/11 = -1 (Weak, blocks RISK-ON)", "example": "8/11 = +1, 5/11 = 0, 3/11 = -1"},
-  "VXX": {"title": "VXX (Volatility Index)", "desc": "Fear gauge based on VXX ETF price level and weekly direction.", "formula": "Level >55: PANIC (↑ score -2, ↓ score -1) | Level 40-55: ELEVATED (↑ score -1, ↓ score 0) | Level 30-40: NEUTRAL (score 0) | Level <30: COMPLACENT (score +1)", "example": "High VXX = fear in market. Falling VXX = fear easing (positive)."},
+  "SIG_VIX": {"title": "VIX (Volatility)", "desc": "Fear gauge: CBOE VIX index level and weekly direction.", "formula": "VIX >30: PANIC (rising -2, falling -1) | 20-30: ELEVATED (rising -1, falling 0) | 15-20: NEUTRAL (0) | <15: COMPLACENT (+1)", "example": "VIX 22 and rising = ELEVATED ↑ (-1)"},
+  "VXX": {"title": "VIX (Volatility)", "desc": "Fear gauge: CBOE VIX index level and weekly direction.", "formula": "VIX >30: PANIC (rising -2, falling -1) | 20-30: ELEVATED (rising -1, falling 0) | 15-20: NEUTRAL (0) | <15: COMPLACENT (+1)", "example": "VIX 22 and rising = ELEVATED ↑ (-1)"},
   "SPY_TLT": {"title": "SPY/TLT (Stocks vs Bonds)", "desc": "Risk appetite ratio. Rising = money flowing to stocks, Falling = money flowing to bonds.", "formula": "1W Change >+2%: RISK-ON ↑ (score +1) | 1W Change <-2%: RISK-OFF ↓ (score -1) | else: NEUTRAL (score 0)", "example": "Rising ratio = risk appetite increasing = bullish signal."},
-  "HYG_LQD": {"title": "HYG/LQD (Credit Spread)", "desc": "Credit stress indicator. Low ratio = investors avoiding junk bonds = stress.", "formula": "Level <0.85: CREDIT STRESS (↓ score -2, ↑ score -1) | Level >0.90: CREDIT OK (score +1) | Level 0.85-0.90: NEUTRAL (score 0)", "example": "Low ratio with falling trend = credit stress worsening."},
+  "SIG_CREDIT": {"title": "HYG/IEF (Credit)", "desc": "Credit stress: high-yield bonds vs 7-10Y Treasuries. A falling ratio means junk bonds lag Treasuries (wider credit spreads).", "formula": "1M change <-1%: CREDIT STRESS (1W falling -2, else -1) | 1M change >+1%: CREDIT OK (+1) | else: NEUTRAL (0)", "example": "1M -1.5% and still falling = CREDIT STRESS ↓ (-2)"},
+  "HYG_IEF": {"title": "HYG/IEF (HY Credit vs Treasuries)", "desc": "Credit risk appetite: high-yield bonds vs 7-10Y Treasuries. Input of the regime credit signal (1M change).", "example": "Falling = credit spreads widening"},
+  "HYG_LQD": {"title": "HYG/LQD (HY vs IG Credit)", "desc": "High-yield vs investment-grade corporate bonds. Display only; the ratio drifts up over time because of the coupon gap, so its level is not a stress threshold.", "example": "Falling = investors moving up in credit quality"},
   "XLY_XLP": {"title": "XLY/XLP (Consumer Cycle)", "desc": "Economic cycle indicator. Rising = consumers spending on discretionary items = expansion.", "formula": "1W Change >+1%: EXPANSION ↑ (score +1) | 1W Change <-1%: CONTRACTION ↓ (score -1) | else: NEUTRAL (score 0)", "example": "Rising ratio = economic expansion signal."},
   "CPER_GLD": {"title": "CPER/GLD (Copper/Gold)", "desc": "Growth vs safety ratio. Rising = industrial demand (growth), Falling = flight to gold (fear).", "formula": "1W Change >+2%: REFLATION ↑ (score +1) | 1W Change <-2%: DEFLATION ↓ (score -1) | else: NEUTRAL (score 0)", "example": "Falling ratio = investors preferring gold over copper = defensive."},
-  "VXX_LEVEL": {"title": "VXX Level", "desc": "Absolute volatility level. > 55 = Panic, 40-55 = Elevated, < 30 = Calm.", "example": "60 = High fear"},
+  "VXX_LEVEL": {"title": "VXX (VIX Futures ETN)", "desc": "Short-term VIX futures ETN price. Decays over time (futures roll), so its level is not comparable across periods; use VIX for levels.", "example": "Weekly change shows fear direction"},
+  "VIX_LEVEL": {"title": "VIX (Fear Index)", "desc": "CBOE implied volatility of S&P 500. >30 Panic, 20-30 Elevated, 15-20 Neutral, <15 Calm.", "example": "22 = Elevated"},
+  "VIX_VIX3M": {"title": "VIX Term Structure (VIX/VIX3M)", "desc": "Short-term vs 3-month implied volatility. Above 1 (backwardation) = acute stress; normally 0.8-0.95.", "example": "1.15 = near-term panic"},
+  "MOVE_LEVEL": {"title": "MOVE (Bond Volatility)", "desc": "ICE BofA MOVE index: implied volatility of US Treasuries. Higher = rates stress.", "example": ">120 = elevated bond stress"},
+  "DXY_LEVEL": {"title": "Dollar Index (DXY)", "desc": "US dollar vs basket of major currencies. Rising = tighter global financial conditions.", "example": "Rising = Dollar strength"},
+  "US10Y": {"title": "10Y Treasury Yield", "desc": "US 10-year Treasury yield in %. Changes are shown in percentage points (pp).", "example": "+0.25 pp in a month = sharp rate rise"},
+  "CURVE_10Y3M": {"title": "Yield Curve 10Y-3M", "desc": "10-year yield minus 3-month bill yield, in percentage points. Below 0 = inverted curve (classic recession warning).", "example": "-0.5 pp = inverted"},
   "GLD_SPY": {"title": "GLD/SPY (Gold vs Stocks)", "desc": "Safe haven demand. Rising = fear, Falling = risk appetite.", "example": "Rising = Flight to gold"},
   "IWM_SPY": {"title": "IWM/SPY (Small vs Large)", "desc": "Risk appetite for small caps. Rising = risk-on, Falling = flight to quality.", "example": "Rising = Small caps outperforming"},
   "ARKK_SPY": {"title": "ARKK/SPY (Speculation)", "desc": "Speculative appetite. Rising = frothy, Falling = risk aversion.", "example": "Falling = Spec unwinding"},
@@ -1160,7 +1169,7 @@ var GLOSS = {
   "XLE_SPY": {"title": "XLE/SPY (Energy)", "desc": "Energy sector relative strength. Rising = energy outperforming.", "example": "Rising = Oil strength"},
   "TIP_IEF": {"title": "TIP/IEF (Breakevens)", "desc": "Inflation expectations. Rising = higher inflation expected.", "example": "Rising = Inflation fears"},
   "DBA_SPY": {"title": "DBA/SPY (Agriculture)", "desc": "Soft commodities vs stocks. Rising = agri outperforming.", "example": "Rising = Food inflation"},
-  "TLT_SHY": {"title": "TLT/SHY (Yield Curve)", "desc": "Duration preference. Falling = curve flattening, Rising = steepening.", "example": "Falling = Recession fears"},
+  "TLT_SHY": {"title": "TLT/SHY (Long vs Short Treasuries)", "desc": "Long vs short Treasury ETF performance. Rising = long bonds outperforming (yields falling at the long end).", "example": "For the yield curve itself see 10Y-3M"},
   "TLT_IEF": {"title": "TLT/IEF (Duration)", "desc": "Long vs intermediate duration. Rising = duration demand.", "example": "Falling = Rate fears"},
   "UUP_LEVEL": {"title": "Dollar Strength", "desc": "USD index level. Rising = tightening, Falling = easing.", "example": "Rising = Dollar strength"},
   "EEM_SPY": {"title": "EEM/SPY (EM vs US)", "desc": "Emerging markets relative performance. Rising = EM outperforming.", "example": "Falling = EM weakness"},
@@ -1520,8 +1529,11 @@ function renderSignals() {
   
   // İsim override'ları
   var nameOverrides = {
-    'BREADTH': 'MARKET BREADTH'
+    'BREADTH': 'MARKET BREADTH',
+    'VXX': 'VIX',          // 2026-12-09: sinyal girdisi ^VIX (anahtar uyum icin VXX)
+    'HYG_LQD': 'HYG/IEF'   // 2026-12-09: kredi sinyali girdisi HYG/IEF (anahtar uyum icin HYG_LQD)
   };
+  var helpKeys = {'VXX': 'SIG_VIX', 'HYG_LQD': 'SIG_CREDIT'};
   
   // Sıralama: BREADTH, RISK (VXX, SPY_TLT, HYG_LQD), CYCLE (XLY_XLP, CPER_GLD)
   var order = ['BREADTH', 'VXX', 'SPY_TLT', 'HYG_LQD', 'XLY_XLP', 'CPER_GLD'];
@@ -1543,7 +1555,7 @@ function renderSignals() {
     // Kategori tag'i - sağ alt köşe
     var catTag = '<span class="signal-cat" style="background:' + catInfo.color + '22;color:' + catInfo.color + ';border:1px solid ' + catInfo.color + '44">' + catInfo.cat + '</span>';
     
-    html += '<div class="signal"><div class="signal-header"><div class="signal-name">' + displayName + '</div><button class="info-btn" data-key="' + k + '" data-level="' + (s.level || '') + '" data-change="' + (s.change || '') + '"><i class="fas fa-info"></i></button></div><div class="signal-val">' + displayVal + '</div><div class="signal-footer"><span class="signal-tag ' + colorClass + '">' + (s.score > 0 ? '+' : '') + s.score + '</span>' + catTag + '</div></div>';
+    html += '<div class="signal"><div class="signal-header"><div class="signal-name">' + displayName + '</div><button class="info-btn" data-key="' + (helpKeys[k] || k) + '" data-level="' + (s.level || '') + '" data-change="' + (s.change || '') + '"><i class="fas fa-info"></i></button></div><div class="signal-val">' + displayVal + '</div><div class="signal-footer"><span class="signal-tag ' + colorClass + '">' + (s.score > 0 ? '+' : '') + s.score + '</span>' + catTag + '</div></div>';
   }
   document.getElementById('signalsGrid').innerHTML = html;
 }
@@ -2349,9 +2361,13 @@ function setTop10SectorP(p) { top10SectorP = p; document.querySelectorAll('#top1
 
 // ========== RATIOS ==========
 var RATIO_REFS = {
-  "VXX_LEVEL": ">55 Panic | 40-55 Elevated | <30 Calm",
+  "VIX_LEVEL": ">30 Panic | 20-30 Elevated | <15 Calm",
+  "VIX_VIX3M": ">1 Acute Stress | <0.9 Calm",
+  "MOVE_LEVEL": "↑ Rates Stress | ↓ Calm",
+  "VXX_LEVEL": "↑ Fear Rising | ↓ Fear Easing",
   "SPY_TLT": "↑ Risk-On | ↓ Risk-Off",
-  "HYG_LQD": "<0.85 Credit Stress | >0.90 Healthy",
+  "HYG_IEF": "1M <-1% Credit Stress | >+1% Healthy",
+  "HYG_LQD": "↑ Risk Appetite | ↓ Quality Flight",
   "GLD_SPY": "↑ Fear/Hedging | ↓ Risk Appetite",
   "IWM_SPY": "↑ Risk-On | ↓ Flight to Quality",
   "ARKK_SPY": "↑ Speculation High | ↓ Risk Aversion",
@@ -2363,9 +2379,12 @@ var RATIO_REFS = {
   "XLE_SPY": "↑ Energy Strong | ↓ Energy Weak",
   "TIP_IEF": "↑ Inflation Rising | ↓ Disinflation",
   "DBA_SPY": "↑ Agri Inflation | ↓ Agri Weak",
-  "TLT_SHY": "↑ Curve Steepening | ↓ Curve Flattening",
+  "TLT_SHY": "↑ Long Bonds Lead | ↓ Short Bonds Lead",
   "TLT_IEF": "↑ Duration Demand | ↓ Rate Fears",
   "UUP_LEVEL": "↑ Tightening | ↓ Easing",
+  "DXY_LEVEL": "↑ Tightening | ↓ Easing",
+  "US10Y": "↑ Rates Up | ↓ Rates Down (pp)",
+  "CURVE_10Y3M": "<0 Inverted | ↑ Steepening",
   "EEM_SPY": "↑ EM Outperform | ↓ EM Underperform",
   "FXI_SPY": "↑ China Strong | ↓ China Weak",
   "KWEB_QQQ": "↑ China Tech Up | ↓ China Tech Down",
@@ -2386,7 +2405,7 @@ function renderRatios() {
     var v = (r.values && r.values[ratioP]) || 0;
     var c = (r.changes && r.changes[ratioP]) || 0;
     var ref = RATIO_REFS[r.id] || '';
-    html += '<div class="ratio-card"><div class="ratio-head"><div class="ratio-title"><div class="ratio-name">' + r.name + '</div><button class="info-btn" data-key="' + r.id + '"><i class="fas fa-info"></i></button></div><span class="ratio-cat">' + r.category + '</span></div><div class="ratio-vals"><div class="ratio-v"><div class="v">' + (v || 0).toFixed(4) + '</div><div class="l">Current</div></div><div class="ratio-v"><div class="v ' + (c > 0 ? 'pos' : c < 0 ? 'neg' : '') + '">' + (c > 0 ? '+' : '') + (c || 0).toFixed(2) + '%</div><div class="l">' + ratioP + ' Chg</div></div></div><div class="ratio-interp">' + ref + '</div></div>';
+    html += '<div class="ratio-card"><div class="ratio-head"><div class="ratio-title"><div class="ratio-name">' + r.name + '</div><button class="info-btn" data-key="' + r.id + '"><i class="fas fa-info"></i></button></div><span class="ratio-cat">' + r.category + '</span></div><div class="ratio-vals"><div class="ratio-v"><div class="v">' + (v || 0).toFixed(4) + '</div><div class="l">Current</div></div><div class="ratio-v"><div class="v ' + (c > 0 ? 'pos' : c < 0 ? 'neg' : '') + '">' + (c > 0 ? '+' : '') + (c || 0).toFixed(2) + (r.changeUnit === 'pp' ? ' pp' : '%') + '</div><div class="l">' + ratioP + ' Chg</div></div></div><div class="ratio-interp">' + ref + '</div></div>';
   }
   document.getElementById('ratiosGrid').innerHTML = html;
 }
