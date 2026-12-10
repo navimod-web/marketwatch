@@ -490,7 +490,7 @@ td{padding:8px 12px;font-family:'JetBrains Mono',monospace;font-size:0.72rem}
 <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;">
 <div style="display:flex;align-items:center;gap:8px;">
 <span style="width:32px;height:32px;background:linear-gradient(135deg,#10b981,#059669);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:0.9rem;color:white;"><i class="fas fa-rocket"></i></span>
-<div><h3 style="font-size:0.95rem;margin:0;color:var(--text);">MOM Stocks</h3><span style="font-size:0.65rem;color:var(--muted);">Top 10 Stocks</span></div>
+<div><h3 style="font-size:0.95rem;margin:0;color:var(--text);">MOM Stocks</h3><span style="font-size:0.65rem;color:var(--muted);">Top 10 Stocks · 52W</span></div>
 </div>
 <button onclick="showBacktestModal('momentum_stocks')" style="background:var(--bg2);border:1px solid var(--border);border-radius:5px;padding:4px 8px;cursor:pointer;color:var(--muted);font-size:0.7rem;display:flex;align-items:center;gap:4px;transition:all 0.2s;" onmouseover="this.style.background='var(--bg3)';this.style.color='var(--green)'" onmouseout="this.style.background='var(--bg2)';this.style.color='var(--muted)'"><i class="fas fa-chart-line"></i></button>
 </div>
@@ -503,6 +503,7 @@ td{padding:8px 12px;font-family:'JetBrains Mono',monospace;font-size:0.72rem}
 <div id="momStockReturn" style="font-family:'JetBrains Mono',monospace;font-size:1.2rem;font-weight:700;color:var(--green);">--%</div>
 <div style="font-size:0.6rem;color:var(--muted);text-transform:uppercase;">Avg Return</div>
 </div>
+<div id="momStockMeta" style="font-size:0.65rem;color:var(--muted);margin-top:8px;text-align:center;">--</div>
 </div>
 </div>
 <!-- Momentum ETFs -->
@@ -510,7 +511,7 @@ td{padding:8px 12px;font-family:'JetBrains Mono',monospace;font-size:0.72rem}
 <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;">
 <div style="display:flex;align-items:center;gap:8px;">
 <span style="width:32px;height:32px;background:linear-gradient(135deg,#10b981,#059669);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:0.9rem;color:white;"><i class="fas fa-layer-group"></i></span>
-<div><h3 style="font-size:0.95rem;margin:0;color:var(--text);">MOM ETFs</h3><span style="font-size:0.65rem;color:var(--muted);">Top 10 ETFs</span></div>
+<div><h3 style="font-size:0.95rem;margin:0;color:var(--text);">MOM ETFs</h3><span style="font-size:0.65rem;color:var(--muted);">Top 10 ETFs · 52W</span></div>
 </div>
 <button onclick="showBacktestModal('momentum_etfs')" style="background:var(--bg2);border:1px solid var(--border);border-radius:5px;padding:4px 8px;cursor:pointer;color:var(--muted);font-size:0.7rem;display:flex;align-items:center;gap:4px;transition:all 0.2s;" onmouseover="this.style.background='var(--bg3)';this.style.color='var(--green)'" onmouseout="this.style.background='var(--bg2)';this.style.color='var(--muted)'"><i class="fas fa-chart-line"></i></button>
 </div>
@@ -523,6 +524,7 @@ td{padding:8px 12px;font-family:'JetBrains Mono',monospace;font-size:0.72rem}
 <div id="momEtfReturn" style="font-family:'JetBrains Mono',monospace;font-size:1.2rem;font-weight:700;color:var(--green);">--%</div>
 <div style="font-size:0.6rem;color:var(--muted);text-transform:uppercase;">Avg Return</div>
 </div>
+<div id="momEtfMeta" style="font-size:0.65rem;color:var(--muted);margin-top:8px;text-align:center;">--</div>
 </div>
 </div>
 <!-- Mean Reversion Stocks -->
@@ -530,7 +532,7 @@ td{padding:8px 12px;font-family:'JetBrains Mono',monospace;font-size:0.72rem}
 <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;">
 <div style="display:flex;align-items:center;gap:8px;">
 <span style="width:32px;height:32px;background:linear-gradient(135deg,#8b5cf6,#7c3aed);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:0.9rem;color:white;"><i class="fas fa-rotate-left"></i></span>
-<div><h3 style="font-size:0.95rem;margin:0;color:var(--text);">MR Stocks</h3><span style="font-size:0.65rem;color:var(--muted);">Top 10 Stocks</span></div>
+<div><h3 style="font-size:0.95rem;margin:0;color:var(--text);">MR Stocks</h3><span style="font-size:0.65rem;color:var(--muted);">Top 10 Stocks · 52W</span></div>
 </div>
 <button onclick="showBacktestModal('mr_stocks')" style="background:var(--bg2);border:1px solid var(--border);border-radius:5px;padding:4px 8px;cursor:pointer;color:var(--muted);font-size:0.7rem;display:flex;align-items:center;gap:4px;transition:all 0.2s;" onmouseover="this.style.background='var(--bg3)';this.style.color='var(--purple)'" onmouseout="this.style.background='var(--bg2)';this.style.color='var(--muted)'"><i class="fas fa-chart-line"></i></button>
 </div>
@@ -543,6 +545,7 @@ td{padding:8px 12px;font-family:'JetBrains Mono',monospace;font-size:0.72rem}
 <div id="mrStockReturn" style="font-family:'JetBrains Mono',monospace;font-size:1.2rem;font-weight:700;color:var(--purple);">--%</div>
 <div style="font-size:0.6rem;color:var(--muted);text-transform:uppercase;">Avg Return</div>
 </div>
+<div id="mrStockMeta" style="font-size:0.65rem;color:var(--muted);margin-top:8px;text-align:center;">--</div>
 </div>
 </div>
 <!-- Mean Reversion ETFs -->
@@ -550,7 +553,7 @@ td{padding:8px 12px;font-family:'JetBrains Mono',monospace;font-size:0.72rem}
 <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;">
 <div style="display:flex;align-items:center;gap:8px;">
 <span style="width:32px;height:32px;background:linear-gradient(135deg,#8b5cf6,#7c3aed);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:0.9rem;color:white;"><i class="fas fa-layer-group"></i></span>
-<div><h3 style="font-size:0.95rem;margin:0;color:var(--text);">MR ETFs</h3><span style="font-size:0.65rem;color:var(--muted);">Top 10 ETFs</span></div>
+<div><h3 style="font-size:0.95rem;margin:0;color:var(--text);">MR ETFs</h3><span style="font-size:0.65rem;color:var(--muted);">Top 10 ETFs · 52W</span></div>
 </div>
 <button onclick="showBacktestModal('mr_etfs')" style="background:var(--bg2);border:1px solid var(--border);border-radius:5px;padding:4px 8px;cursor:pointer;color:var(--muted);font-size:0.7rem;display:flex;align-items:center;gap:4px;transition:all 0.2s;" onmouseover="this.style.background='var(--bg3)';this.style.color='var(--purple)'" onmouseout="this.style.background='var(--bg2)';this.style.color='var(--muted)'"><i class="fas fa-chart-line"></i></button>
 </div>
@@ -563,6 +566,7 @@ td{padding:8px 12px;font-family:'JetBrains Mono',monospace;font-size:0.72rem}
 <div id="mrEtfReturn" style="font-family:'JetBrains Mono',monospace;font-size:1.2rem;font-weight:700;color:var(--purple);">--%</div>
 <div style="font-size:0.6rem;color:var(--muted);text-transform:uppercase;">Avg Return</div>
 </div>
+<div id="mrEtfMeta" style="font-size:0.65rem;color:var(--muted);margin-top:8px;text-align:center;">--</div>
 </div>
 </div>
 </div>
@@ -575,14 +579,14 @@ td{padding:8px 12px;font-family:'JetBrains Mono',monospace;font-size:0.72rem}
 <span id="backtestModalIcon" style="width:36px;height:36px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1rem;color:white;"></span>
 <div>
 <h3 id="backtestModalTitle" style="margin:0;font-size:1.1rem;color:var(--text);"></h3>
-<span id="backtestModalSubtitle" style="font-size:0.75rem;color:var(--muted);">4-Week Backtest</span>
+<span id="backtestModalSubtitle" style="font-size:0.75rem;color:var(--muted);">52-Week Backtest</span>
 </div>
 </div>
 <button onclick="closeBacktestModal()" style="background:none;border:none;color:var(--muted);font-size:1.2rem;cursor:pointer;padding:4px;"><i class="fas fa-times"></i></button>
 </div>
 <div style="padding:16px 20px;">
 <!-- Summary Stats -->
-<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:16px;">
+<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:16px;">
 <div style="background:var(--bg2);border-radius:8px;padding:10px;text-align:center;">
 <div id="modalHitRate" style="font-family:'JetBrains Mono',monospace;font-size:1.2rem;font-weight:700;">--%</div>
 <div style="font-size:0.6rem;color:var(--muted);text-transform:uppercase;">Hit Rate</div>
@@ -595,7 +599,12 @@ td{padding:8px 12px;font-family:'JetBrains Mono',monospace;font-size:0.72rem}
 <div id="modalTrades" style="font-family:'JetBrains Mono',monospace;font-size:1.2rem;font-weight:700;">-</div>
 <div style="font-size:0.6rem;color:var(--muted);text-transform:uppercase;">Trades</div>
 </div>
+<div style="background:var(--bg2);border-radius:8px;padding:10px;text-align:center;">
+<div id="modalDefenseWeeks" style="font-family:'JetBrains Mono',monospace;font-size:1.2rem;font-weight:700;color:#f43f5e;">-</div>
+<div style="font-size:0.6rem;color:var(--muted);text-transform:uppercase;">Defense Wks</div>
 </div>
+</div>
+<div id="modalWindow" style="font-size:0.7rem;color:var(--muted);margin:-8px 0 14px;"></div>
 <!-- Weekly Breakdown -->
 <h4 style="margin:0 0 10px;font-size:0.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.5px;"><i class="fas fa-calendar-week"></i> Weekly Performance</h4>
 <div id="weeklyBreakdown" style="display:flex;flex-direction:column;gap:6px;"></div>
@@ -647,21 +656,20 @@ td{padding:8px 12px;font-family:'JetBrains Mono',monospace;font-size:0.72rem}
 <div class="methodology-grid">
 <div class="methodology-col">
 <h5 style="color:var(--green);">🚀 Momentum</h5>
-<div class="weight-item"><span>Metrics</span><span>R50/T50</span></div>
-<div class="weight-item"><span>Periods</span><span>1W=60%, 2W=30%, 1M=10%</span></div>
+<div class="weight-item"><span>Stocks</span><span>12-1 Momentum (12M return, ex last 1M)</span></div>
+<div class="weight-item"><span>ETFs</span><span>R50/T50 · 1W=60%, 2W=30%, 1M=10%</span></div>
 <div class="weight-item"><span>Defense</span><span>VIX Spike +8%, 2d</span></div>
 </div>
 <div class="methodology-col">
 <h5 style="color:var(--purple);">↩️ Mean Reversion</h5>
-<div class="weight-item"><span>Metrics</span><span>R50/S50</span></div>
-<div class="weight-item"><span>Periods</span><span>1W=50%, 2W=25%, 1M=15%, 3M=10%</span></div>
-<div class="weight-item"><span>Sigma Filter</span><span>-1.5σ (MA10d)</span></div>
+<div class="weight-item"><span>Stocks</span><span>R50/S50 · 1M · Sigma -1σ (MA21d)</span></div>
+<div class="weight-item"><span>ETFs</span><span>R50/S50 · 1W=50%, 2W=25%, 1M=15%, 3M=10% · Sigma -1.5σ (MA10d)</span></div>
 <div class="weight-item"><span>Defense</span><span>VIX>30 OR Spike+10%</span></div>
 </div>
 </div>
-<p style="font-size:0.7rem;color:#10b981;margin-top:10px;"><i class="fas fa-filter"></i> <strong>Momentum Filters:</strong> Sector 2W, Downside Vol 20%, MA Stack (2W>1M>3M), DD 1M>3%, R²<0.2, Sigma 2σ</p>
-<p style="font-size:0.7rem;color:#8b5cf6;margin-top:4px;"><i class="fas fa-filter"></i> <strong>Mean Reversion Filters:</strong> Volatility Top 20%, Sigma -1.5σ (MA10d) → Only truly oversold</p>
-<p style="font-size:0.7rem;color:#f59e0b;margin-top:4px;"><i class="fas fa-chart-bar"></i> <strong>4W Performance:</strong> Based on last 4 completed weeks backtest (40 trades)</p>
+<p style="font-size:0.7rem;color:#10b981;margin-top:10px;"><i class="fas fa-filter"></i> <strong>Momentum Filters (ETFs only):</strong> Downside Vol 20%, MA Stack (2W>1M>3M), DD 1M>3%, R²<0.2, Sigma 2σ. Stocks: no filters.</p>
+<p style="font-size:0.7rem;color:#8b5cf6;margin-top:4px;"><i class="fas fa-filter"></i> <strong>Mean Reversion Filters:</strong> Volatility Top 20% removed, Sigma filter (oversold only)</p>
+<p style="font-size:0.7rem;color:#f59e0b;margin-top:4px;"><i class="fas fa-chart-bar"></i> <strong>52W Performance:</strong> <span id="qrPerfNote">Last 52 completed weeks · Top 10 each week · Monday open → Friday close · no trades in defense weeks</span></p>
 <div class="quant-disclaimer">
 <i class="fas fa-exclamation-triangle"></i>
 Backtested performance is not indicative of future results. These are statistical rankings based on quantitative metrics only. Not financial advice.
@@ -1366,11 +1374,18 @@ function renderQuantRankings() {
   }
   
   // ========== PERFORMANCE CARDS - 4 Ayrı Kart ==========
-  var perf4w = rankings.performance_4w || {};
+  // 2026-12-10: ana pencere 52 hafta (performance_52w); eski JSON icin performance_4w yedek
+  var perf4w = rankings.performance_52w || rankings.performance_4w || {};
   
   // Helper function
   function updatePerfCard(hitRateId, returnId, perf, color) {
     if (!perf) return;
+    var metaEl = document.getElementById(hitRateId.replace('HitRate', 'Meta'));
+    if (metaEl) {
+      var nw = perf.n_weeks || ((perf.active_weeks || 0) + (perf.defense_weeks || 0));
+      metaEl.textContent = (perf.total_trades || 0) + ' trades · ' + (perf.active_weeks || 0) + ' active / ' +
+        (perf.defense_weeks || 0) + ' defense of ' + nw + ' wks';
+    }
     var hitEl = document.getElementById(hitRateId);
     var retEl = document.getElementById(returnId);
     if (hitEl) {
@@ -1383,6 +1398,13 @@ function renderQuantRankings() {
     }
   }
   
+  var noteEl = document.getElementById('qrPerfNote');
+  var anyPerf = perf4w.momentum_stocks || perf4w.mr_stocks;
+  if (noteEl && anyPerf && anyPerf.window_start) {
+    noteEl.textContent = 'Last ' + (anyPerf.n_weeks || 52) + ' completed weeks (' + anyPerf.window_start + ' → ' + anyPerf.window_end +
+      ') · Top 10 each week · Monday open → Friday close · no trades in defense weeks';
+  }
+
   // Momentum Stocks
   updatePerfCard('momStockHitRate', 'momStockReturn', perf4w.momentum_stocks, 'var(--green)');
   
@@ -2206,7 +2228,7 @@ function renderBriefStocks() {
 function showBacktestModal(strategy) {
   var modal = document.getElementById('backtestModal');
   var rankings = DATA.quant_rankings || {};
-  var perf4w = rankings.performance_4w || {};
+  var perf4w = rankings.performance_52w || rankings.performance_4w || {};
   
   // Strateji bilgileri
   var configs = {
@@ -2215,7 +2237,7 @@ function showBacktestModal(strategy) {
       bgGradient: 'linear-gradient(135deg,#10b981,#059669)',
       icon: 'fa-rocket',
       title: 'Momentum Stocks',
-      subtitle: 'Top 10 Stocks • 4-Week Backtest',
+      subtitle: 'Top 10 Stocks • 52-Week Backtest',
       perfKey: 'momentum_stocks'
     },
     'momentum_etfs': {
@@ -2223,7 +2245,7 @@ function showBacktestModal(strategy) {
       bgGradient: 'linear-gradient(135deg,#10b981,#059669)',
       icon: 'fa-layer-group',
       title: 'Momentum ETFs',
-      subtitle: 'Top 10 ETFs • 4-Week Backtest',
+      subtitle: 'Top 10 ETFs • 52-Week Backtest',
       perfKey: 'momentum_etfs'
     },
     'mr_stocks': {
@@ -2231,7 +2253,7 @@ function showBacktestModal(strategy) {
       bgGradient: 'linear-gradient(135deg,#8b5cf6,#7c3aed)',
       icon: 'fa-rotate-left',
       title: 'Mean Reversion Stocks',
-      subtitle: 'Top 10 Stocks • 4-Week Backtest',
+      subtitle: 'Top 10 Stocks • 52-Week Backtest',
       perfKey: 'mr_stocks'
     },
     'mr_etfs': {
@@ -2239,7 +2261,7 @@ function showBacktestModal(strategy) {
       bgGradient: 'linear-gradient(135deg,#8b5cf6,#7c3aed)',
       icon: 'fa-layer-group',
       title: 'Mean Reversion ETFs',
-      subtitle: 'Top 10 ETFs • 4-Week Backtest',
+      subtitle: 'Top 10 ETFs • 52-Week Backtest',
       perfKey: 'mr_etfs'
     }
   };
@@ -2270,6 +2292,8 @@ function renderBacktestData(perf, color) {
     document.getElementById('modalHitRate').textContent = '--%';
     document.getElementById('modalAvgReturn').textContent = '--%';
     document.getElementById('modalTrades').textContent = '-';
+    document.getElementById('modalDefenseWeeks').textContent = '-';
+    document.getElementById('modalWindow').textContent = '';
     document.getElementById('weeklyBreakdown').innerHTML = '<div style="text-align:center;padding:20px;color:var(--muted);"><i class="fas fa-shield-halved" style="font-size:1.5rem;opacity:0.3;display:block;margin-bottom:8px;"></i>All filtered out</div>';
     return;
   }
@@ -2284,10 +2308,13 @@ function renderBacktestData(perf, color) {
   
   document.getElementById('modalTrades').textContent = perf.total_trades;
   document.getElementById('modalTrades').style.color = color;
+  document.getElementById('modalDefenseWeeks').textContent = (perf.defense_weeks || 0) + '/' + (perf.n_weeks || ((perf.active_weeks || 0) + (perf.defense_weeks || 0)));
+  document.getElementById('modalWindow').textContent = perf.window_start ?
+    (perf.window_start + ' → ' + perf.window_end + ' · ' + (perf.active_weeks || 0) + ' active weeks · ' + (perf.defense_weeks || 0) + ' defense weeks (cash)') : '';
   
   // Weekly breakdown
   var weeklyHtml = '';
-  var weeklySummary = perf.weekly_summary || [];
+  var weeklySummary = (perf.weekly_summary || []).slice().reverse();  // en yeni hafta ustte
   
   // Tarih formatlama
   function formatDateRange(entry, exit) {
@@ -2332,7 +2359,7 @@ function renderBacktestData(perf, color) {
     weeklyHtml += '<div style="font-weight:600;color:var(--text);font-size:0.85rem;">' + dateRange + '</div>';
     
     if (isDefense) {
-      weeklyHtml += '<div style="display:flex;align-items:center;gap:5px;color:#f43f5e;font-size:0.75rem;background:rgba(244,63,94,0.15);padding:4px 8px;border-radius:5px;"><i class="fas fa-shield-halved"></i> DEFENSE</div>';
+      weeklyHtml += '<div title="' + (week.defense_reason || '') + '" style="display:flex;align-items:center;gap:5px;color:#f43f5e;font-size:0.75rem;background:rgba(244,63,94,0.15);padding:4px 8px;border-radius:5px;"><i class="fas fa-shield-halved"></i> DEFENSE' + (week.defense_reason ? ' · ' + week.defense_reason : '') + '</div>';
     } else if (isNoData) {
       weeklyHtml += '<div style="display:flex;align-items:center;gap:5px;color:var(--muted);font-size:0.75rem;background:rgba(100,100,100,0.15);padding:4px 8px;border-radius:5px;"><i class="fas fa-ban"></i> No qualifying assets</div>';
     } else {
