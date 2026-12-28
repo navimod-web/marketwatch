@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T16:01:55.518200",
-  "update_time": "2026-12-27 16:01",
+  "generated_at": "2026-12-28T07:01:52.103773",
+  "update_time": "2026-12-28 07:01",
   "etf_count": 84,
   "stock_count": 173,
   "ratio_count": 33,
@@ -524,22 +524,22 @@
       "name": "Dollar Index (DXY)",
       "category": "Fed/Rates",
       "values": {
-        "1W": 106.06,
-        "2W": 106.06,
-        "1M": 106.06,
-        "3M": 106.06,
-        "6M": 106.06,
-        "12M": 106.06
+        "1W": 106.291,
+        "2W": 106.291,
+        "1M": 106.291,
+        "3M": 106.291,
+        "6M": 106.291,
+        "12M": 106.291
       },
       "changes": {
-        "1W": 0.01,
-        "2W": 0.37,
-        "1M": 2.17,
-        "3M": 5.04,
-        "6M": 4.64,
-        "12M": 8.29
+        "1W": 0.0,
+        "2W": 0.74,
+        "1M": 2.53,
+        "3M": 5.03,
+        "6M": 5.12,
+        "12M": 8.48
       },
-      "asOf": "2026-12-24"
+      "asOf": "2026-12-27"
     },
     {
       "id": "US10Y",
@@ -1152,7 +1152,7 @@
         "RETURN": -2.19,
         "TREND": -3.23,
         "ACCELERATION": 23.99,
-        "QUALITY": 0.148,
+        "QUALITY": 0.1481,
         "SHARPE": -0.76,
         "SORTINO": -1.13,
         "STABILITY": -0.83
@@ -17239,8 +17239,8 @@
     }
   ],
   "quant_rankings": {
-    "score_date": "2026-12-24",
-    "score_date_weekday": "Thursday",
+    "score_date": "2026-12-27",
+    "score_date_weekday": "Sunday",
     "defense_mode": {
       "momentum": {
         "active": false,
@@ -17255,22 +17255,85 @@
     "performance_52w": {
       "momentum_stocks": {
         "hit_rate": 54.6,
-        "avg_return": 0.918,
+        "avg_return": 0.913,
         "total_trades": 350,
         "positive_trades": 191,
         "defense_weeks": 17,
         "active_weeks": 35,
         "n_weeks": 52,
-        "window_start": "2025-12-29",
-        "window_end": "2026-12-24",
+        "window_start": "2025-12-22",
+        "window_end": "2026-12-18",
         "weekly_summary": [
+          {
+            "week": "2025-W51",
+            "entry_date": "2025-12-22",
+            "exit_date": "2025-12-26",
+            "defense": false,
+            "defense_reason": null,
+            "return": -0.22856058993689143,
+            "hit_rate": 60.0,
+            "trades": 10,
+            "positive": 6,
+            "symbols": [
+              {
+                "symbol": "NEM",
+                "positive": true,
+                "return": 0.94
+              },
+              {
+                "symbol": "PLTR",
+                "positive": false,
+                "return": -3.25
+              },
+              {
+                "symbol": "LRCX",
+                "positive": true,
+                "return": 1.36
+              },
+              {
+                "symbol": "GE",
+                "positive": true,
+                "return": 1.77
+              },
+              {
+                "symbol": "CVS",
+                "positive": true,
+                "return": 2.5
+              },
+              {
+                "symbol": "AMD",
+                "positive": false,
+                "return": -2.28
+              },
+              {
+                "symbol": "INTC",
+                "positive": false,
+                "return": -4.46
+              },
+              {
+                "symbol": "WELL",
+                "positive": true,
+                "return": 0.73
+              },
+              {
+                "symbol": "CEG",
+                "positive": false,
+                "return": -0.77
+              },
+              {
+                "symbol": "GOOGL",
+                "positive": true,
+                "return": 1.17
+              }
+            ]
+          },
           {
             "week": "2025-W52",
             "entry_date": "2025-12-29",
             "exit_date": "2026-01-02",
             "defense": false,
             "defense_reason": null,
-            "return": 1.3155753522018443,
+            "return": 1.3155750341584436,
             "hit_rate": 70.0,
             "trades": 10,
             "positive": 7,
@@ -17333,7 +17396,7 @@
             "exit_date": "2026-01-09",
             "defense": false,
             "defense_reason": null,
-            "return": 3.197691348103677,
+            "return": 3.197691772881572,
             "hit_rate": 70.0,
             "trades": 10,
             "positive": 7,
@@ -17396,7 +17459,7 @@
             "exit_date": "2026-01-16",
             "defense": false,
             "defense_reason": null,
-            "return": 3.0713729919132318,
+            "return": 3.0713749765321006,
             "hit_rate": 80.0,
             "trades": 10,
             "positive": 8,
@@ -17459,7 +17522,7 @@
             "exit_date": "2026-01-23",
             "defense": false,
             "defense_reason": null,
-            "return": 1.4523469434867988,
+            "return": 1.4523469274128897,
             "hit_rate": 50.0,
             "trades": 10,
             "positive": 5,
@@ -17522,7 +17585,7 @@
             "exit_date": "2026-01-30",
             "defense": false,
             "defense_reason": null,
-            "return": -1.367908334465518,
+            "return": -1.367906469326618,
             "hit_rate": 50.0,
             "trades": 10,
             "positive": 5,
@@ -17585,7 +17648,7 @@
             "exit_date": "2026-02-06",
             "defense": false,
             "defense_reason": null,
-            "return": -0.2801236283120946,
+            "return": -0.28012435186717244,
             "hit_rate": 50.0,
             "trades": 10,
             "positive": 5,
@@ -17672,7 +17735,7 @@
             "exit_date": "2026-02-27",
             "defense": false,
             "defense_reason": null,
-            "return": -0.8043718844068127,
+            "return": -0.804370696359884,
             "hit_rate": 30.0,
             "trades": 10,
             "positive": 3,
@@ -17771,7 +17834,7 @@
             "exit_date": "2026-03-27",
             "defense": false,
             "defense_reason": null,
-            "return": -3.3540995991161813,
+            "return": -3.3540982128260035,
             "hit_rate": 10.0,
             "trades": 10,
             "positive": 1,
@@ -17846,7 +17909,7 @@
             "exit_date": "2026-04-10",
             "defense": false,
             "defense_reason": null,
-            "return": 12.339701169064368,
+            "return": 12.339703153873929,
             "hit_rate": 100.0,
             "trades": 10,
             "positive": 10,
@@ -17909,7 +17972,7 @@
             "exit_date": "2026-04-17",
             "defense": false,
             "defense_reason": null,
-            "return": 1.991539647622328,
+            "return": 1.9915373827490783,
             "hit_rate": 60.0,
             "trades": 10,
             "positive": 6,
@@ -17972,7 +18035,7 @@
             "exit_date": "2026-04-24",
             "defense": false,
             "defense_reason": null,
-            "return": 7.752871947952404,
+            "return": 7.752872050289722,
             "hit_rate": 90.0,
             "trades": 10,
             "positive": 9,
@@ -18035,7 +18098,7 @@
             "exit_date": "2026-05-01",
             "defense": false,
             "defense_reason": null,
-            "return": 1.159439805506044,
+            "return": 1.1594391450313526,
             "hit_rate": 50.0,
             "trades": 10,
             "positive": 5,
@@ -18098,7 +18161,7 @@
             "exit_date": "2026-05-08",
             "defense": false,
             "defense_reason": null,
-            "return": 10.285025365543643,
+            "return": 10.285025155255749,
             "hit_rate": 90.0,
             "trades": 10,
             "positive": 9,
@@ -18161,7 +18224,7 @@
             "exit_date": "2026-05-15",
             "defense": false,
             "defense_reason": null,
-            "return": -4.399665016978177,
+            "return": -4.399664677813328,
             "hit_rate": 10.0,
             "trades": 10,
             "positive": 1,
@@ -18224,7 +18287,7 @@
             "exit_date": "2026-05-22",
             "defense": false,
             "defense_reason": null,
-            "return": 0.7747145083281495,
+            "return": 0.7747132834323343,
             "hit_rate": 30.0,
             "trades": 10,
             "positive": 3,
@@ -18287,7 +18350,7 @@
             "exit_date": "2026-05-29",
             "defense": false,
             "defense_reason": null,
-            "return": 0.47757241313373217,
+            "return": 0.47757017153877257,
             "hit_rate": 50.0,
             "trades": 10,
             "positive": 5,
@@ -18350,7 +18413,7 @@
             "exit_date": "2026-06-05",
             "defense": false,
             "defense_reason": null,
-            "return": -1.8598348197819985,
+            "return": -1.8598353843171478,
             "hit_rate": 30.0,
             "trades": 10,
             "positive": 3,
@@ -18425,7 +18488,7 @@
             "exit_date": "2026-06-18",
             "defense": false,
             "defense_reason": null,
-            "return": 0.500775421188574,
+            "return": 0.5007760911877215,
             "hit_rate": 80.0,
             "trades": 10,
             "positive": 8,
@@ -18488,7 +18551,7 @@
             "exit_date": "2026-06-26",
             "defense": false,
             "defense_reason": null,
-            "return": -4.277830616535049,
+            "return": -4.277827872637948,
             "hit_rate": 20.0,
             "trades": 10,
             "positive": 2,
@@ -18551,7 +18614,7 @@
             "exit_date": "2026-07-02",
             "defense": false,
             "defense_reason": null,
-            "return": -3.2553215676605483,
+            "return": -3.255324085181262,
             "hit_rate": 10.0,
             "trades": 10,
             "positive": 1,
@@ -18614,7 +18677,7 @@
             "exit_date": "2026-07-10",
             "defense": false,
             "defense_reason": null,
-            "return": -1.856193622571538,
+            "return": -1.856192909877672,
             "hit_rate": 30.0,
             "trades": 10,
             "positive": 3,
@@ -18677,7 +18740,7 @@
             "exit_date": "2026-07-17",
             "defense": false,
             "defense_reason": null,
-            "return": -5.163784713652792,
+            "return": -5.163785836527929,
             "hit_rate": 10.0,
             "trades": 10,
             "positive": 1,
@@ -18764,7 +18827,7 @@
             "exit_date": "2026-08-07",
             "defense": false,
             "defense_reason": null,
-            "return": 6.568553978421425,
+            "return": 6.568553499592268,
             "hit_rate": 90.0,
             "trades": 10,
             "positive": 9,
@@ -18890,7 +18953,7 @@
             "exit_date": "2026-08-21",
             "defense": false,
             "defense_reason": null,
-            "return": -5.936337712017559,
+            "return": -5.936336884976219,
             "hit_rate": 20.0,
             "trades": 10,
             "positive": 2,
@@ -18953,7 +19016,7 @@
             "exit_date": "2026-08-28",
             "defense": false,
             "defense_reason": null,
-            "return": -0.4559961584854767,
+            "return": -0.4559971256510698,
             "hit_rate": 50.0,
             "trades": 10,
             "positive": 5,
@@ -19079,7 +19142,7 @@
             "exit_date": "2026-09-11",
             "defense": false,
             "defense_reason": null,
-            "return": 0.24223806024175287,
+            "return": 0.24223708727774013,
             "hit_rate": 50.0,
             "trades": 10,
             "positive": 5,
@@ -19205,7 +19268,7 @@
             "exit_date": "2026-09-25",
             "defense": false,
             "defense_reason": null,
-            "return": 1.4921782751274943,
+            "return": 1.4921793671819235,
             "hit_rate": 60.0,
             "trades": 10,
             "positive": 6,
@@ -19609,90 +19672,90 @@
             "trades": 0,
             "positive": 0,
             "symbols": []
-          },
-          {
-            "week": "2026-W51",
-            "entry_date": "2026-12-21",
-            "exit_date": "2026-12-24",
-            "defense": false,
-            "defense_reason": null,
-            "return": -0.06909415330764279,
-            "hit_rate": 60.0,
-            "trades": 10,
-            "positive": 6,
-            "symbols": [
-              {
-                "symbol": "AMD",
-                "positive": false,
-                "return": -4.98
-              },
-              {
-                "symbol": "MPC",
-                "positive": true,
-                "return": 1.62
-              },
-              {
-                "symbol": "VLO",
-                "positive": true,
-                "return": 2.15
-              },
-              {
-                "symbol": "PSX",
-                "positive": true,
-                "return": 2.07
-              },
-              {
-                "symbol": "PANW",
-                "positive": true,
-                "return": 0.29
-              },
-              {
-                "symbol": "TGT",
-                "positive": false,
-                "return": -5.32
-              },
-              {
-                "symbol": "TXN",
-                "positive": false,
-                "return": -1.28
-              },
-              {
-                "symbol": "NUE",
-                "positive": true,
-                "return": 2.89
-              },
-              {
-                "symbol": "INTC",
-                "positive": false,
-                "return": -1.91
-              },
-              {
-                "symbol": "EOG",
-                "positive": true,
-                "return": 3.78
-              }
-            ]
           }
         ]
       },
       "momentum_etfs": {
-        "hit_rate": 61.2,
-        "avg_return": 0.247,
-        "total_trades": 273,
-        "positive_trades": 167,
+        "hit_rate": 61.6,
+        "avg_return": 0.269,
+        "total_trades": 279,
+        "positive_trades": 172,
         "defense_weeks": 17,
         "active_weeks": 35,
         "n_weeks": 52,
-        "window_start": "2025-12-29",
-        "window_end": "2026-12-24",
+        "window_start": "2025-12-22",
+        "window_end": "2026-12-18",
         "weekly_summary": [
+          {
+            "week": "2025-W51",
+            "entry_date": "2025-12-22",
+            "exit_date": "2025-12-26",
+            "defense": false,
+            "defense_reason": null,
+            "return": 0.798692181387146,
+            "hit_rate": 90.0,
+            "trades": 10,
+            "positive": 9,
+            "symbols": [
+              {
+                "symbol": "GLD",
+                "positive": true,
+                "return": 2.4
+              },
+              {
+                "symbol": "XLB",
+                "positive": true,
+                "return": 1.59
+              },
+              {
+                "symbol": "GLDI",
+                "positive": true,
+                "return": 0.05
+              },
+              {
+                "symbol": "VGK",
+                "positive": true,
+                "return": 1.17
+              },
+              {
+                "symbol": "VXUS",
+                "positive": true,
+                "return": 1.2
+              },
+              {
+                "symbol": "IJH",
+                "positive": true,
+                "return": 0.21
+              },
+              {
+                "symbol": "XLF",
+                "positive": true,
+                "return": 1.59
+              },
+              {
+                "symbol": "XRT",
+                "positive": false,
+                "return": -0.42
+              },
+              {
+                "symbol": "IJJ",
+                "positive": true,
+                "return": 0.03
+              },
+              {
+                "symbol": "HYG",
+                "positive": true,
+                "return": 0.17
+              }
+            ]
+          },
           {
             "week": "2025-W52",
             "entry_date": "2025-12-29",
             "exit_date": "2026-01-02",
             "defense": false,
             "defense_reason": null,
-            "return": -0.08365884646382882,
+            "return": -0.0836533513087101,
             "hit_rate": 50.0,
             "trades": 10,
             "positive": 5,
@@ -19755,7 +19818,7 @@
             "exit_date": "2026-01-09",
             "defense": false,
             "defense_reason": null,
-            "return": 1.2941278163093872,
+            "return": 1.2941307380620235,
             "hit_rate": 90.0,
             "trades": 10,
             "positive": 9,
@@ -19818,7 +19881,7 @@
             "exit_date": "2026-01-16",
             "defense": false,
             "defense_reason": null,
-            "return": 0.09799274567989791,
+            "return": 0.09799363787478477,
             "hit_rate": 60.0,
             "trades": 10,
             "positive": 6,
@@ -19881,7 +19944,7 @@
             "exit_date": "2026-01-23",
             "defense": false,
             "defense_reason": null,
-            "return": 0.941738662407138,
+            "return": 0.9417371292673906,
             "hit_rate": 90.0,
             "trades": 10,
             "positive": 9,
@@ -19944,7 +20007,7 @@
             "exit_date": "2026-01-30",
             "defense": false,
             "defense_reason": null,
-            "return": -0.8918820048871234,
+            "return": -0.8918819526414158,
             "hit_rate": 40.0,
             "trades": 10,
             "positive": 4,
@@ -20007,7 +20070,7 @@
             "exit_date": "2026-02-06",
             "defense": false,
             "defense_reason": null,
-            "return": 2.633455348396882,
+            "return": 2.633449319771899,
             "hit_rate": 100.0,
             "trades": 10,
             "positive": 10,
@@ -20094,7 +20157,7 @@
             "exit_date": "2026-02-27",
             "defense": false,
             "defense_reason": null,
-            "return": 0.552014062889643,
+            "return": 0.5520125175622281,
             "hit_rate": 90.0,
             "trades": 10,
             "positive": 9,
@@ -20193,7 +20256,7 @@
             "exit_date": "2026-03-27",
             "defense": false,
             "defense_reason": null,
-            "return": 3.3043827964511263,
+            "return": 3.30438310727776,
             "hit_rate": 100.0,
             "trades": 6,
             "positive": 6,
@@ -20248,7 +20311,7 @@
             "exit_date": "2026-04-10",
             "defense": false,
             "defense_reason": null,
-            "return": -0.632416310592171,
+            "return": -0.632416308246625,
             "hit_rate": 50.0,
             "trades": 2,
             "positive": 1,
@@ -20271,7 +20334,7 @@
             "exit_date": "2026-04-17",
             "defense": false,
             "defense_reason": null,
-            "return": 0.054638617329683115,
+            "return": 0.05466434337009218,
             "hit_rate": 100.0,
             "trades": 1,
             "positive": 1,
@@ -20289,7 +20352,7 @@
             "exit_date": "2026-04-24",
             "defense": false,
             "defense_reason": null,
-            "return": 0.054611506474766536,
+            "return": 0.05462006964980226,
             "hit_rate": 100.0,
             "trades": 1,
             "positive": 1,
@@ -20307,7 +20370,7 @@
             "exit_date": "2026-05-01",
             "defense": false,
             "defense_reason": null,
-            "return": 0.7091150667358626,
+            "return": 0.7091163906588427,
             "hit_rate": 90.0,
             "trades": 10,
             "positive": 9,
@@ -20370,7 +20433,7 @@
             "exit_date": "2026-05-08",
             "defense": false,
             "defense_reason": null,
-            "return": 2.8038947326890873,
+            "return": 2.803894772746371,
             "hit_rate": 90.0,
             "trades": 10,
             "positive": 9,
@@ -20433,7 +20496,7 @@
             "exit_date": "2026-05-15",
             "defense": false,
             "defense_reason": null,
-            "return": -1.33346019046778,
+            "return": -1.333466886671718,
             "hit_rate": 40.0,
             "trades": 10,
             "positive": 4,
@@ -20496,7 +20559,7 @@
             "exit_date": "2026-05-22",
             "defense": false,
             "defense_reason": null,
-            "return": 0.8186165815087748,
+            "return": 0.8186138148033669,
             "hit_rate": 88.9,
             "trades": 9,
             "positive": 8,
@@ -20554,7 +20617,7 @@
             "exit_date": "2026-05-29",
             "defense": false,
             "defense_reason": null,
-            "return": 1.5892250174156706,
+            "return": 1.5892269098401568,
             "hit_rate": 66.7,
             "trades": 9,
             "positive": 6,
@@ -20612,7 +20675,7 @@
             "exit_date": "2026-06-05",
             "defense": false,
             "defense_reason": null,
-            "return": -1.326874514280237,
+            "return": -1.3268733674419801,
             "hit_rate": 37.5,
             "trades": 8,
             "positive": 3,
@@ -20677,7 +20740,7 @@
             "exit_date": "2026-06-18",
             "defense": false,
             "defense_reason": null,
-            "return": -0.5027763488364883,
+            "return": -0.5027806496056705,
             "hit_rate": 28.6,
             "trades": 7,
             "positive": 2,
@@ -20725,7 +20788,7 @@
             "exit_date": "2026-06-26",
             "defense": false,
             "defense_reason": null,
-            "return": 1.0344953837898552,
+            "return": 1.034491029362149,
             "hit_rate": 80.0,
             "trades": 10,
             "positive": 8,
@@ -20788,7 +20851,7 @@
             "exit_date": "2026-07-02",
             "defense": false,
             "defense_reason": null,
-            "return": 0.06993995223950472,
+            "return": 0.06993951502522328,
             "hit_rate": 37.5,
             "trades": 8,
             "positive": 3,
@@ -20841,7 +20904,7 @@
             "exit_date": "2026-07-10",
             "defense": false,
             "defense_reason": null,
-            "return": -0.32826572488269923,
+            "return": -0.3282624157512548,
             "hit_rate": 10.0,
             "trades": 10,
             "positive": 1,
@@ -20904,7 +20967,7 @@
             "exit_date": "2026-07-17",
             "defense": false,
             "defense_reason": null,
-            "return": -0.2785529595329776,
+            "return": -0.2785556573647232,
             "hit_rate": 33.3,
             "trades": 9,
             "positive": 3,
@@ -20986,7 +21049,7 @@
             "exit_date": "2026-08-07",
             "defense": false,
             "defense_reason": null,
-            "return": 0.7838170007967002,
+            "return": 0.7838139719049134,
             "hit_rate": 71.4,
             "trades": 7,
             "positive": 5,
@@ -21034,7 +21097,7 @@
             "exit_date": "2026-08-14",
             "defense": false,
             "defense_reason": null,
-            "return": 0.39978120248325033,
+            "return": 0.3997803055131277,
             "hit_rate": 90.0,
             "trades": 10,
             "positive": 9,
@@ -21097,7 +21160,7 @@
             "exit_date": "2026-08-21",
             "defense": false,
             "defense_reason": null,
-            "return": -0.7658389413070665,
+            "return": -0.7658379239917347,
             "hit_rate": 10.0,
             "trades": 10,
             "positive": 1,
@@ -21160,7 +21223,7 @@
             "exit_date": "2026-08-28",
             "defense": false,
             "defense_reason": null,
-            "return": -0.5991080803659689,
+            "return": -0.5991065533301942,
             "hit_rate": 30.0,
             "trades": 10,
             "positive": 3,
@@ -21223,7 +21286,7 @@
             "exit_date": "2026-09-04",
             "defense": false,
             "defense_reason": null,
-            "return": 0.3486816631984934,
+            "return": 0.34868335495730424,
             "hit_rate": 70.0,
             "trades": 10,
             "positive": 7,
@@ -21334,7 +21397,7 @@
             "exit_date": "2026-09-18",
             "defense": false,
             "defense_reason": null,
-            "return": -1.1834313256783011,
+            "return": -1.1834318275975406,
             "hit_rate": 25.0,
             "trades": 8,
             "positive": 2,
@@ -21387,7 +21450,7 @@
             "exit_date": "2026-09-25",
             "defense": false,
             "defense_reason": null,
-            "return": -0.13768311873529004,
+            "return": -0.1376879787365537,
             "hit_rate": 60.0,
             "trades": 5,
             "positive": 3,
@@ -21425,7 +21488,7 @@
             "exit_date": "2026-10-02",
             "defense": false,
             "defense_reason": null,
-            "return": 0.6812229557854366,
+            "return": 0.6812246429749536,
             "hit_rate": 100.0,
             "trades": 5,
             "positive": 5,
@@ -21463,7 +21526,7 @@
             "exit_date": "2026-10-09",
             "defense": false,
             "defense_reason": null,
-            "return": 0.38902549198485126,
+            "return": 0.3890283024922188,
             "hit_rate": 83.3,
             "trades": 6,
             "positive": 5,
@@ -21676,60 +21739,90 @@
             "trades": 0,
             "positive": 0,
             "symbols": []
-          },
-          {
-            "week": "2026-W51",
-            "entry_date": "2026-12-21",
-            "exit_date": "2026-12-24",
-            "defense": false,
-            "defense_reason": null,
-            "return": 0.05831482371722596,
-            "hit_rate": 100.0,
-            "trades": 4,
-            "positive": 4,
-            "symbols": [
-              {
-                "symbol": "UUP",
-                "positive": true,
-                "return": 0.03
-              },
-              {
-                "symbol": "BIL",
-                "positive": true,
-                "return": 0.06
-              },
-              {
-                "symbol": "SHY",
-                "positive": true,
-                "return": 0.09
-              },
-              {
-                "symbol": "LQD",
-                "positive": true,
-                "return": 0.05
-              }
-            ]
           }
         ]
       },
       "mr_stocks": {
-        "hit_rate": 55.5,
-        "avg_return": 0.459,
+        "hit_rate": 55.2,
+        "avg_return": 0.421,
         "total_trades": 384,
-        "positive_trades": 213,
+        "positive_trades": 212,
         "defense_weeks": 13,
         "active_weeks": 39,
         "n_weeks": 52,
-        "window_start": "2025-12-29",
-        "window_end": "2026-12-24",
+        "window_start": "2025-12-22",
+        "window_end": "2026-12-18",
         "weekly_summary": [
+          {
+            "week": "2025-W51",
+            "entry_date": "2025-12-22",
+            "exit_date": "2025-12-26",
+            "defense": false,
+            "defense_reason": null,
+            "return": 1.03866285503321,
+            "hit_rate": 80.0,
+            "trades": 10,
+            "positive": 8,
+            "symbols": [
+              {
+                "symbol": "MPC",
+                "positive": false,
+                "return": -3.66
+              },
+              {
+                "symbol": "TMUS",
+                "positive": true,
+                "return": 2.65
+              },
+              {
+                "symbol": "T",
+                "positive": true,
+                "return": 2.07
+              },
+              {
+                "symbol": "COST",
+                "positive": true,
+                "return": 2.27
+              },
+              {
+                "symbol": "VLO",
+                "positive": false,
+                "return": -0.29
+              },
+              {
+                "symbol": "XEL",
+                "positive": true,
+                "return": 2.35
+              },
+              {
+                "symbol": "NEE",
+                "positive": true,
+                "return": 1.76
+              },
+              {
+                "symbol": "AEP",
+                "positive": true,
+                "return": 1.32
+              },
+              {
+                "symbol": "WELL",
+                "positive": true,
+                "return": 0.73
+              },
+              {
+                "symbol": "LNT",
+                "positive": true,
+                "return": 1.18
+              }
+            ]
+          },
           {
             "week": "2025-W52",
             "entry_date": "2025-12-29",
             "exit_date": "2026-01-02",
             "defense": false,
             "defense_reason": null,
-            "return": 0.08918890155897857,
+            "return": 0.08918844658410609,
             "hit_rate": 44.4,
             "trades": 9,
             "positive": 4,
@@ -21787,7 +21880,7 @@
             "exit_date": "2026-01-09",
             "defense": false,
             "defense_reason": null,
-            "return": 2.4579994706081743,
+            "return": 2.4579997855810967,
             "hit_rate": 70.0,
             "trades": 10,
             "positive": 7,
@@ -21850,7 +21943,7 @@
             "exit_date": "2026-01-16",
             "defense": false,
             "defense_reason": null,
-            "return": 2.5754258429199504,
+            "return": 2.5754268752329526,
             "hit_rate": 70.0,
             "trades": 10,
             "positive": 7,
@@ -21913,7 +22006,7 @@
             "exit_date": "2026-01-23",
             "defense": false,
             "defense_reason": null,
-            "return": 1.938362659804423,
+            "return": 1.938358182090327,
             "hit_rate": 80.0,
             "trades": 10,
             "positive": 8,
@@ -21976,7 +22069,7 @@
             "exit_date": "2026-01-30",
             "defense": false,
             "defense_reason": null,
-            "return": 0.6670410250116056,
+            "return": 0.6670389470111139,
             "hit_rate": 60.0,
             "trades": 10,
             "positive": 6,
@@ -22039,7 +22132,7 @@
             "exit_date": "2026-02-06",
             "defense": false,
             "defense_reason": null,
-            "return": -7.506365325023365,
+            "return": -7.506367643437879,
             "hit_rate": 20.0,
             "trades": 10,
             "positive": 2,
@@ -22126,7 +22219,7 @@
             "exit_date": "2026-02-27",
             "defense": false,
             "defense_reason": null,
-            "return": 0.14886168660444504,
+            "return": 0.14886387707907003,
             "hit_rate": 55.6,
             "trades": 9,
             "positive": 5,
@@ -22184,7 +22277,7 @@
             "exit_date": "2026-03-06",
             "defense": false,
             "defense_reason": null,
-            "return": -0.48291114714337224,
+            "return": -0.4829081912691757,
             "hit_rate": 50.0,
             "trades": 10,
             "positive": 5,
@@ -22259,7 +22352,7 @@
             "exit_date": "2026-03-20",
             "defense": false,
             "defense_reason": null,
-            "return": -1.1011943805414606,
+            "return": -1.1011962156864952,
             "hit_rate": 30.0,
             "trades": 10,
             "positive": 3,
@@ -22346,7 +22439,7 @@
             "exit_date": "2026-04-10",
             "defense": false,
             "defense_reason": null,
-            "return": 1.7141167625090827,
+            "return": 1.7141133158463007,
             "hit_rate": 60.0,
             "trades": 10,
             "positive": 6,
@@ -22409,7 +22502,7 @@
             "exit_date": "2026-04-17",
             "defense": false,
             "defense_reason": null,
-            "return": 4.83500312858944,
+            "return": 4.835001388697347,
             "hit_rate": 70.0,
             "trades": 10,
             "positive": 7,
@@ -22472,7 +22565,7 @@
             "exit_date": "2026-04-24",
             "defense": false,
             "defense_reason": null,
-            "return": -0.08217128905372525,
+            "return": -0.08217501982197532,
             "hit_rate": 70.0,
             "trades": 10,
             "positive": 7,
@@ -22535,7 +22628,7 @@
             "exit_date": "2026-05-01",
             "defense": false,
             "defense_reason": null,
-            "return": 2.0209244241822155,
+            "return": 2.020925311727951,
             "hit_rate": 70.0,
             "trades": 10,
             "positive": 7,
@@ -22598,7 +22691,7 @@
             "exit_date": "2026-05-08",
             "defense": false,
             "defense_reason": null,
-            "return": -1.493372166680658,
+            "return": -1.4933702058134215,
             "hit_rate": 30.0,
             "trades": 10,
             "positive": 3,
@@ -22661,7 +22754,7 @@
             "exit_date": "2026-05-15",
             "defense": false,
             "defense_reason": null,
-            "return": -0.5424685196962054,
+            "return": -0.5424723043479993,
             "hit_rate": 50.0,
             "trades": 10,
             "positive": 5,
@@ -22724,7 +22817,7 @@
             "exit_date": "2026-05-22",
             "defense": false,
             "defense_reason": null,
-            "return": 3.1680732939904344,
+            "return": 3.1680751415329,
             "hit_rate": 80.0,
             "trades": 10,
             "positive": 8,
@@ -22787,7 +22880,7 @@
             "exit_date": "2026-05-29",
             "defense": false,
             "defense_reason": null,
-            "return": -1.8877300400490986,
+            "return": -1.8877290676912155,
             "hit_rate": 22.2,
             "trades": 9,
             "positive": 2,
@@ -22845,7 +22938,7 @@
             "exit_date": "2026-06-05",
             "defense": false,
             "defense_reason": null,
-            "return": 0.9212035107197533,
+            "return": 0.9212030366917656,
             "hit_rate": 60.0,
             "trades": 10,
             "positive": 6,
@@ -22920,7 +23013,7 @@
             "exit_date": "2026-06-18",
             "defense": false,
             "defense_reason": null,
-            "return": 0.23269851901538754,
+            "return": 0.2326992517239769,
             "hit_rate": 40.0,
             "trades": 10,
             "positive": 4,
@@ -22983,7 +23076,7 @@
             "exit_date": "2026-06-26",
             "defense": false,
             "defense_reason": null,
-            "return": -1.8546853085262995,
+            "return": -1.8546845421742097,
             "hit_rate": 30.0,
             "trades": 10,
             "positive": 3,
@@ -23046,7 +23139,7 @@
             "exit_date": "2026-07-02",
             "defense": false,
             "defense_reason": null,
-            "return": 2.688262041541395,
+            "return": 2.6882632929036996,
             "hit_rate": 80.0,
             "trades": 10,
             "positive": 8,
@@ -23089,7 +23182,7 @@
               {
                 "symbol": "SLB",
                 "positive": false,
-                "return": -3.81
+                "return": -3.82
               },
               {
                 "symbol": "PFE",
@@ -23109,7 +23202,7 @@
             "exit_date": "2026-07-10",
             "defense": false,
             "defense_reason": null,
-            "return": 5.096437349552366,
+            "return": 5.096435915908112,
             "hit_rate": 100.0,
             "trades": 10,
             "positive": 10,
@@ -23172,7 +23265,7 @@
             "exit_date": "2026-07-17",
             "defense": false,
             "defense_reason": null,
-            "return": 0.9945894382405474,
+            "return": 0.9945902194524869,
             "hit_rate": 80.0,
             "trades": 10,
             "positive": 8,
@@ -23247,7 +23340,7 @@
             "exit_date": "2026-07-31",
             "defense": false,
             "defense_reason": null,
-            "return": 2.9027487081907224,
+            "return": 2.902749705506937,
             "hit_rate": 90.0,
             "trades": 10,
             "positive": 9,
@@ -23310,7 +23403,7 @@
             "exit_date": "2026-08-07",
             "defense": false,
             "defense_reason": null,
-            "return": 3.072225864008984,
+            "return": 3.072225143189884,
             "hit_rate": 70.0,
             "trades": 10,
             "positive": 7,
@@ -23373,7 +23466,7 @@
             "exit_date": "2026-08-14",
             "defense": false,
             "defense_reason": null,
-            "return": 1.3450037735945544,
+            "return": 1.345004011283456,
             "hit_rate": 70.0,
             "trades": 10,
             "positive": 7,
@@ -23562,7 +23655,7 @@
             "exit_date": "2026-09-04",
             "defense": false,
             "defense_reason": null,
-            "return": -0.48810745966835434,
+            "return": -0.4881075025231684,
             "hit_rate": 50.0,
             "trades": 10,
             "positive": 5,
@@ -24242,83 +24335,48 @@
                 "return": -1.85
               }
             ]
-          },
-          {
-            "week": "2026-W51",
-            "entry_date": "2026-12-21",
-            "exit_date": "2026-12-24",
-            "defense": false,
-            "defense_reason": null,
-            "return": 2.510895920800982,
-            "hit_rate": 90.0,
-            "trades": 10,
-            "positive": 9,
-            "symbols": [
-              {
-                "symbol": "CRM",
-                "positive": false,
-                "return": -1.9
-              },
-              {
-                "symbol": "PFE",
-                "positive": true,
-                "return": 3.89
-              },
-              {
-                "symbol": "TFC",
-                "positive": true,
-                "return": 1.66
-              },
-              {
-                "symbol": "USB",
-                "positive": true,
-                "return": 2.23
-              },
-              {
-                "symbol": "SYK",
-                "positive": true,
-                "return": 2.65
-              },
-              {
-                "symbol": "GILD",
-                "positive": true,
-                "return": 5.89
-              },
-              {
-                "symbol": "JNJ",
-                "positive": true,
-                "return": 1.97
-              },
-              {
-                "symbol": "UBER",
-                "positive": true,
-                "return": 2.31
-              },
-              {
-                "symbol": "DOW",
-                "positive": true,
-                "return": 2.6
-              },
-              {
-                "symbol": "AIG",
-                "positive": true,
-                "return": 3.82
-              }
-            ]
           }
         ]
       },
       "mr_etfs": {
-        "hit_rate": 52.9,
-        "avg_return": 0.035,
-        "total_trades": 153,
-        "positive_trades": 81,
+        "hit_rate": 53.2,
+        "avg_return": 0.052,
+        "total_trades": 156,
+        "positive_trades": 83,
         "defense_weeks": 13,
-        "active_weeks": 31,
+        "active_weeks": 32,
         "n_weeks": 52,
-        "window_start": "2025-12-29",
-        "window_end": "2026-12-24",
+        "window_start": "2025-12-22",
+        "window_end": "2026-12-18",
         "weekly_summary": [
+          {
+            "week": "2025-W51",
+            "entry_date": "2025-12-22",
+            "exit_date": "2025-12-26",
+            "defense": false,
+            "defense_reason": null,
+            "return": 0.9477039271254428,
+            "hit_rate": 100.0,
+            "trades": 3,
+            "positive": 3,
+            "symbols": [
+              {
+                "symbol": "VXZ",
+                "positive": true,
+                "return": 0.3
+              },
+              {
+                "symbol": "SOYB",
+                "positive": true,
+                "return": 0.86
+              },
+              {
+                "symbol": "XLRE",
+                "positive": true,
+                "return": 1.68
+              }
+            ]
+          },
           {
             "week": "2025-W52",
             "entry_date": "2025-12-29",
@@ -24338,7 +24396,7 @@
             "exit_date": "2026-01-09",
             "defense": false,
             "defense_reason": null,
-            "return": 1.612298110300329,
+            "return": 1.6122950633453002,
             "hit_rate": 100.0,
             "trades": 6,
             "positive": 6,
@@ -24404,7 +24462,7 @@
             "exit_date": "2026-01-23",
             "defense": false,
             "defense_reason": null,
-            "return": 1.2886147416907257,
+            "return": 1.288611368624486,
             "hit_rate": 100.0,
             "trades": 5,
             "positive": 5,
@@ -24442,7 +24500,7 @@
             "exit_date": "2026-01-30",
             "defense": false,
             "defense_reason": null,
-            "return": -0.5915529569711198,
+            "return": -0.5915500630269835,
             "hit_rate": 66.7,
             "trades": 3,
             "positive": 2,
@@ -24470,7 +24528,7 @@
             "exit_date": "2026-02-06",
             "defense": false,
             "defense_reason": null,
-            "return": 0.19046691140480604,
+            "return": 0.19046383383311985,
             "hit_rate": 55.6,
             "trades": 9,
             "positive": 5,
@@ -24552,7 +24610,7 @@
             "exit_date": "2026-02-27",
             "defense": false,
             "defense_reason": null,
-            "return": -0.49035522350200367,
+            "return": -0.4903429546670113,
             "hit_rate": 0.0,
             "trades": 1,
             "positive": 0,
@@ -24570,7 +24628,7 @@
             "exit_date": "2026-03-06",
             "defense": false,
             "defense_reason": null,
-            "return": -1.2310697110378244,
+            "return": -1.2310695763168122,
             "hit_rate": 0.0,
             "trades": 3,
             "positive": 0,
@@ -24610,7 +24668,7 @@
             "exit_date": "2026-03-20",
             "defense": false,
             "defense_reason": null,
-            "return": -2.4152657325708757,
+            "return": -2.4152698840581497,
             "hit_rate": 0.0,
             "trades": 10,
             "positive": 0,
@@ -24715,7 +24773,7 @@
             "exit_date": "2026-04-17",
             "defense": false,
             "defense_reason": null,
-            "return": 2.7640061025817353,
+            "return": 2.7640070319327674,
             "hit_rate": 57.1,
             "trades": 7,
             "positive": 4,
@@ -24763,7 +24821,7 @@
             "exit_date": "2026-04-24",
             "defense": false,
             "defense_reason": null,
-            "return": 1.6143369507795657,
+            "return": 1.6143324197712194,
             "hit_rate": 50.0,
             "trades": 2,
             "positive": 1,
@@ -24786,7 +24844,7 @@
             "exit_date": "2026-05-01",
             "defense": false,
             "defense_reason": null,
-            "return": 0.7140875257377832,
+            "return": 0.7140848352085449,
             "hit_rate": 100.0,
             "trades": 4,
             "positive": 4,
@@ -24832,7 +24890,7 @@
             "exit_date": "2026-05-15",
             "defense": false,
             "defense_reason": null,
-            "return": -1.5197012544936606,
+            "return": -1.5196932916746675,
             "hit_rate": 0.0,
             "trades": 2,
             "positive": 0,
@@ -24855,7 +24913,7 @@
             "exit_date": "2026-05-22",
             "defense": false,
             "defense_reason": null,
-            "return": 0.8537347083096447,
+            "return": 0.853738845645745,
             "hit_rate": 80.0,
             "trades": 10,
             "positive": 8,
@@ -24941,7 +24999,7 @@
             "exit_date": "2026-06-05",
             "defense": false,
             "defense_reason": null,
-            "return": 1.2605221171871817,
+            "return": 1.2605221083763896,
             "hit_rate": 80.0,
             "trades": 5,
             "positive": 4,
@@ -25014,7 +25072,7 @@
             "exit_date": "2026-06-26",
             "defense": false,
             "defense_reason": null,
-            "return": -0.060333414732309056,
+            "return": -0.06033473506245812,
             "hit_rate": 50.0,
             "trades": 6,
             "positive": 3,
@@ -25113,7 +25171,7 @@
             "exit_date": "2026-07-31",
             "defense": false,
             "defense_reason": null,
-            "return": 1.0812573253269107,
+            "return": 1.0812565820002997,
             "hit_rate": 70.0,
             "trades": 10,
             "positive": 7,
@@ -25176,7 +25234,7 @@
             "exit_date": "2026-08-07",
             "defense": false,
             "defense_reason": null,
-            "return": 0.9471756780928525,
+            "return": 0.9471758207383348,
             "hit_rate": 50.0,
             "trades": 6,
             "positive": 3,
@@ -25255,7 +25313,7 @@
             "exit_date": "2026-08-28",
             "defense": false,
             "defense_reason": null,
-            "return": -1.5989637097316267,
+            "return": -1.5989612859342026,
             "hit_rate": 0.0,
             "trades": 4,
             "positive": 0,
@@ -25288,7 +25346,7 @@
             "exit_date": "2026-09-04",
             "defense": false,
             "defense_reason": null,
-            "return": -1.1156233910151914,
+            "return": -1.1156234012344668,
             "hit_rate": 50.0,
             "trades": 4,
             "positive": 2,
@@ -25334,10 +25392,10 @@
             "exit_date": "2026-09-18",
             "defense": false,
             "defense_reason": null,
-            "return": 0.019449134640346796,
-            "hit_rate": 55.6,
+            "return": 0.01945034064446929,
+            "hit_rate": 44.4,
             "trades": 9,
-            "positive": 5,
+            "positive": 4,
             "symbols": [
               {
                 "symbol": "IEF",
@@ -25366,8 +25424,8 @@
               },
               {
                 "symbol": "GOVT",
-                "positive": true,
-                "return": 0.0
+                "positive": false,
+                "return": -0.0
               },
               {
                 "symbol": "LQD",
@@ -25430,7 +25488,7 @@
             "exit_date": "2026-10-02",
             "defense": false,
             "defense_reason": null,
-            "return": -1.1381006429797602,
+            "return": -1.1380966369564605,
             "hit_rate": 0.0,
             "trades": 5,
             "positive": 0,
@@ -25577,7 +25635,7 @@
             "exit_date": "2026-11-20",
             "defense": false,
             "defense_reason": null,
-            "return": -1.688880856357955,
+            "return": -1.6888799172115454,
             "hit_rate": 70.0,
             "trades": 10,
             "positive": 7,
@@ -25733,35 +25791,34 @@
                 "return": 0.1
               }
             ]
-          },
-          {
-            "week": "2026-W51",
-            "entry_date": "2026-12-21",
-            "exit_date": "2026-12-24",
-            "defense": false,
-            "defense_reason": null,
-            "return": 0.0,
-            "hit_rate": 0.0,
-            "trades": 0,
-            "positive": 0,
-            "symbols": [],
-            "note": "No qualifying stocks"
           }
         ]
       }
     },
     "performance_4w": {
       "momentum_stocks": {
-        "hit_rate": 70.0,
-        "avg_return": 2.356,
-        "total_trades": 20,
-        "positive_trades": 14,
-        "defense_weeks": 2,
-        "active_weeks": 2,
+        "hit_rate": 80.0,
+        "avg_return": 4.781,
+        "total_trades": 10,
+        "positive_trades": 8,
+        "defense_weeks": 3,
+        "active_weeks": 1,
         "n_weeks": 4,
-        "window_start": "2026-11-30",
-        "window_end": "2026-12-24",
+        "window_start": "2026-11-23",
+        "window_end": "2026-12-18",
         "weekly_summary": [
+          {
+            "week": "2026-W47",
+            "entry_date": "2026-11-23",
+            "exit_date": "2026-11-27",
+            "defense": true,
+            "defense_reason": "VIX Spike +46.1%",
+            "return": 0.0,
+            "hit_rate": 0.0,
+            "trades": 0,
+            "positive": 0,
+            "symbols": []
+          },
           {
             "week": "2026-W48",
             "entry_date": "2026-11-30",
@@ -25848,69 +25905,6 @@
             "trades": 0,
             "positive": 0,
             "symbols": []
-          },
-          {
-            "week": "2026-W51",
-            "entry_date": "2026-12-21",
-            "exit_date": "2026-12-24",
-            "defense": false,
-            "defense_reason": null,
-            "return": -0.06909415330764279,
-            "hit_rate": 60.0,
-            "trades": 10,
-            "positive": 6,
-            "symbols": [
-              {
-                "symbol": "AMD",
-                "positive": false,
-                "return": -4.98
-              },
-              {
-                "symbol": "MPC",
-                "positive": true,
-                "return": 1.62
-              },
-              {
-                "symbol": "VLO",
-                "positive": true,
-                "return": 2.15
-              },
-              {
-                "symbol": "PSX",
-                "positive": true,
-                "return": 2.07
-              },
-              {
-                "symbol": "PANW",
-                "positive": true,
-                "return": 0.29
-              },
-              {
-                "symbol": "TGT",
-                "positive": false,
-                "return": -5.32
-              },
-              {
-                "symbol": "TXN",
-                "positive": false,
-                "return": -1.28
-              },
-              {
-                "symbol": "NUE",
-                "positive": true,
-                "return": 2.89
-              },
-              {
-                "symbol": "INTC",
-                "positive": false,
-                "return": -1.91
-              },
-              {
-                "symbol": "EOG",
-                "positive": true,
-                "return": 3.78
-              }
-            ]
           }
         ],
         "weekly_results": [
@@ -25983,90 +25977,32 @@
             "score": 94.77,
             "return": -0.6439005800812692,
             "positive": false
-          },
-          {
-            "week": "2026-W51",
-            "symbol": "AMD",
-            "score": 100.0,
-            "return": -4.984790934337302,
-            "positive": false
-          },
-          {
-            "week": "2026-W51",
-            "symbol": "MPC",
-            "score": 99.42,
-            "return": 1.6208790045323163,
-            "positive": true
-          },
-          {
-            "week": "2026-W51",
-            "symbol": "VLO",
-            "score": 98.84,
-            "return": 2.149065961483698,
-            "positive": true
-          },
-          {
-            "week": "2026-W51",
-            "symbol": "PSX",
-            "score": 98.26,
-            "return": 2.071222962901076,
-            "positive": true
-          },
-          {
-            "week": "2026-W51",
-            "symbol": "PANW",
-            "score": 97.67,
-            "return": 0.2902927341403849,
-            "positive": true
-          },
-          {
-            "week": "2026-W51",
-            "symbol": "TGT",
-            "score": 97.09,
-            "return": -5.317114246816623,
-            "positive": false
-          },
-          {
-            "week": "2026-W51",
-            "symbol": "TXN",
-            "score": 96.51,
-            "return": -1.2839928737954476,
-            "positive": false
-          },
-          {
-            "week": "2026-W51",
-            "symbol": "NUE",
-            "score": 95.93,
-            "return": 2.891683040785442,
-            "positive": true
-          },
-          {
-            "week": "2026-W51",
-            "symbol": "INTC",
-            "score": 95.35,
-            "return": -1.9078731600708054,
-            "positive": false
-          },
-          {
-            "week": "2026-W51",
-            "symbol": "EOG",
-            "score": 94.77,
-            "return": 3.779685978100833,
-            "positive": true
           }
         ]
       },
       "momentum_etfs": {
-        "hit_rate": 85.7,
-        "avg_return": -0.058,
-        "total_trades": 7,
-        "positive_trades": 6,
-        "defense_weeks": 2,
-        "active_weeks": 2,
+        "hit_rate": 66.7,
+        "avg_return": -0.212,
+        "total_trades": 3,
+        "positive_trades": 2,
+        "defense_weeks": 3,
+        "active_weeks": 1,
         "n_weeks": 4,
-        "window_start": "2026-11-30",
-        "window_end": "2026-12-24",
+        "window_start": "2026-11-23",
+        "window_end": "2026-12-18",
         "weekly_summary": [
+          {
+            "week": "2026-W47",
+            "entry_date": "2026-11-23",
+            "exit_date": "2026-11-27",
+            "defense": true,
+            "defense_reason": "VIX Spike +46.1%",
+            "return": 0.0,
+            "hit_rate": 0.0,
+            "trades": 0,
+            "positive": 0,
+            "symbols": []
+          },
           {
             "week": "2026-W48",
             "entry_date": "2026-11-30",
@@ -26118,39 +26054,6 @@
             "trades": 0,
             "positive": 0,
             "symbols": []
-          },
-          {
-            "week": "2026-W51",
-            "entry_date": "2026-12-21",
-            "exit_date": "2026-12-24",
-            "defense": false,
-            "defense_reason": null,
-            "return": 0.05831482371722596,
-            "hit_rate": 100.0,
-            "trades": 4,
-            "positive": 4,
-            "symbols": [
-              {
-                "symbol": "UUP",
-                "positive": true,
-                "return": 0.03
-              },
-              {
-                "symbol": "BIL",
-                "positive": true,
-                "return": 0.06
-              },
-              {
-                "symbol": "SHY",
-                "positive": true,
-                "return": 0.09
-              },
-              {
-                "symbol": "LQD",
-                "positive": true,
-                "return": 0.05
-              }
-            ]
           }
         ],
         "weekly_results": [
@@ -26174,45 +26077,30 @@
             "score": 30.0,
             "return": 0.07332385119891427,
             "positive": true
-          },
-          {
-            "week": "2026-W51",
-            "symbol": "UUP",
-            "score": 100.0,
-            "return": 0.03370484953191255,
-            "positive": true
-          },
-          {
-            "week": "2026-W51",
-            "symbol": "BIL",
-            "score": 43.33,
-            "return": 0.06464766645581932,
-            "positive": true
-          },
-          {
-            "week": "2026-W51",
-            "symbol": "SHY",
-            "score": 30.0,
-            "return": 0.08635541195720631,
-            "positive": true
-          },
-          {
-            "week": "2026-W51",
-            "symbol": "LQD",
-            "score": 26.67,
-            "return": 0.048551366923965666,
-            "positive": true
           }
         ]
       },
       "momentum": {
-        "hit_rate": 74.1,
-        "avg_return": 1.73,
-        "total_trades": 27,
-        "positive_trades": 20,
-        "defense_weeks": 2,
-        "active_weeks": 2,
+        "hit_rate": 76.9,
+        "avg_return": 3.629,
+        "total_trades": 13,
+        "positive_trades": 10,
+        "defense_weeks": 3,
+        "active_weeks": 1,
         "weekly_summary": [
+          {
+            "week": "2026-W47",
+            "entry_date": "2026-11-23",
+            "exit_date": "2026-11-27",
+            "defense": true,
+            "defense_reason": "VIX Spike +46.1%",
+            "return": 0.0,
+            "hit_rate": 0.0,
+            "trades": 0,
+            "positive": 0,
+            "stock_symbols": [],
+            "etf_symbols": []
+          },
           {
             "week": "2026-W48",
             "entry_date": "2026-11-30",
@@ -26318,104 +26206,31 @@
             "positive": 0,
             "stock_symbols": [],
             "etf_symbols": []
-          },
-          {
-            "week": "2026-W51",
-            "entry_date": "2026-12-21",
-            "exit_date": "2026-12-24",
-            "defense": false,
-            "defense_reason": null,
-            "return": -0.03269158844339458,
-            "hit_rate": 71.4,
-            "trades": 14,
-            "positive": 10,
-            "stock_symbols": [
-              {
-                "symbol": "AMD",
-                "positive": false,
-                "return": -4.98
-              },
-              {
-                "symbol": "MPC",
-                "positive": true,
-                "return": 1.62
-              },
-              {
-                "symbol": "VLO",
-                "positive": true,
-                "return": 2.15
-              },
-              {
-                "symbol": "PSX",
-                "positive": true,
-                "return": 2.07
-              },
-              {
-                "symbol": "PANW",
-                "positive": true,
-                "return": 0.29
-              },
-              {
-                "symbol": "TGT",
-                "positive": false,
-                "return": -5.32
-              },
-              {
-                "symbol": "TXN",
-                "positive": false,
-                "return": -1.28
-              },
-              {
-                "symbol": "NUE",
-                "positive": true,
-                "return": 2.89
-              },
-              {
-                "symbol": "INTC",
-                "positive": false,
-                "return": -1.91
-              },
-              {
-                "symbol": "EOG",
-                "positive": true,
-                "return": 3.78
-              }
-            ],
-            "etf_symbols": [
-              {
-                "symbol": "UUP",
-                "positive": true,
-                "return": 0.03
-              },
-              {
-                "symbol": "BIL",
-                "positive": true,
-                "return": 0.06
-              },
-              {
-                "symbol": "SHY",
-                "positive": true,
-                "return": 0.09
-              },
-              {
-                "symbol": "LQD",
-                "positive": true,
-                "return": 0.05
-              }
-            ]
           }
         ],
         "stock_performance": {
-          "hit_rate": 70.0,
-          "avg_return": 2.356,
-          "total_trades": 20,
-          "positive_trades": 14,
-          "defense_weeks": 2,
-          "active_weeks": 2,
+          "hit_rate": 80.0,
+          "avg_return": 4.781,
+          "total_trades": 10,
+          "positive_trades": 8,
+          "defense_weeks": 3,
+          "active_weeks": 1,
           "n_weeks": 4,
-          "window_start": "2026-11-30",
-          "window_end": "2026-12-24",
+          "window_start": "2026-11-23",
+          "window_end": "2026-12-18",
           "weekly_summary": [
+            {
+              "week": "2026-W47",
+              "entry_date": "2026-11-23",
+              "exit_date": "2026-11-27",
+              "defense": true,
+              "defense_reason": "VIX Spike +46.1%",
+              "return": 0.0,
+              "hit_rate": 0.0,
+              "trades": 0,
+              "positive": 0,
+              "symbols": []
+            },
             {
               "week": "2026-W48",
               "entry_date": "2026-11-30",
@@ -26502,69 +26317,6 @@
               "trades": 0,
               "positive": 0,
               "symbols": []
-            },
-            {
-              "week": "2026-W51",
-              "entry_date": "2026-12-21",
-              "exit_date": "2026-12-24",
-              "defense": false,
-              "defense_reason": null,
-              "return": -0.06909415330764279,
-              "hit_rate": 60.0,
-              "trades": 10,
-              "positive": 6,
-              "symbols": [
-                {
-                  "symbol": "AMD",
-                  "positive": false,
-                  "return": -4.98
-                },
-                {
-                  "symbol": "MPC",
-                  "positive": true,
-                  "return": 1.62
-                },
-                {
-                  "symbol": "VLO",
-                  "positive": true,
-                  "return": 2.15
-                },
-                {
-                  "symbol": "PSX",
-                  "positive": true,
-                  "return": 2.07
-                },
-                {
-                  "symbol": "PANW",
-                  "positive": true,
-                  "return": 0.29
-                },
-                {
-                  "symbol": "TGT",
-                  "positive": false,
-                  "return": -5.32
-                },
-                {
-                  "symbol": "TXN",
-                  "positive": false,
-                  "return": -1.28
-                },
-                {
-                  "symbol": "NUE",
-                  "positive": true,
-                  "return": 2.89
-                },
-                {
-                  "symbol": "INTC",
-                  "positive": false,
-                  "return": -1.91
-                },
-                {
-                  "symbol": "EOG",
-                  "positive": true,
-                  "return": 3.78
-                }
-              ]
             }
           ],
           "weekly_results": [
@@ -26637,90 +26389,32 @@
               "score": 94.77,
               "return": -0.6439005800812692,
               "positive": false
-            },
-            {
-              "week": "2026-W51",
-              "symbol": "AMD",
-              "score": 100.0,
-              "return": -4.984790934337302,
-              "positive": false
-            },
-            {
-              "week": "2026-W51",
-              "symbol": "MPC",
-              "score": 99.42,
-              "return": 1.6208790045323163,
-              "positive": true
-            },
-            {
-              "week": "2026-W51",
-              "symbol": "VLO",
-              "score": 98.84,
-              "return": 2.149065961483698,
-              "positive": true
-            },
-            {
-              "week": "2026-W51",
-              "symbol": "PSX",
-              "score": 98.26,
-              "return": 2.071222962901076,
-              "positive": true
-            },
-            {
-              "week": "2026-W51",
-              "symbol": "PANW",
-              "score": 97.67,
-              "return": 0.2902927341403849,
-              "positive": true
-            },
-            {
-              "week": "2026-W51",
-              "symbol": "TGT",
-              "score": 97.09,
-              "return": -5.317114246816623,
-              "positive": false
-            },
-            {
-              "week": "2026-W51",
-              "symbol": "TXN",
-              "score": 96.51,
-              "return": -1.2839928737954476,
-              "positive": false
-            },
-            {
-              "week": "2026-W51",
-              "symbol": "NUE",
-              "score": 95.93,
-              "return": 2.891683040785442,
-              "positive": true
-            },
-            {
-              "week": "2026-W51",
-              "symbol": "INTC",
-              "score": 95.35,
-              "return": -1.9078731600708054,
-              "positive": false
-            },
-            {
-              "week": "2026-W51",
-              "symbol": "EOG",
-              "score": 94.77,
-              "return": 3.779685978100833,
-              "positive": true
             }
           ]
         },
         "etf_performance": {
-          "hit_rate": 85.7,
-          "avg_return": -0.058,
-          "total_trades": 7,
-          "positive_trades": 6,
-          "defense_weeks": 2,
-          "active_weeks": 2,
+          "hit_rate": 66.7,
+          "avg_return": -0.212,
+          "total_trades": 3,
+          "positive_trades": 2,
+          "defense_weeks": 3,
+          "active_weeks": 1,
           "n_weeks": 4,
-          "window_start": "2026-11-30",
-          "window_end": "2026-12-24",
+          "window_start": "2026-11-23",
+          "window_end": "2026-12-18",
           "weekly_summary": [
+            {
+              "week": "2026-W47",
+              "entry_date": "2026-11-23",
+              "exit_date": "2026-11-27",
+              "defense": true,
+              "defense_reason": "VIX Spike +46.1%",
+              "return": 0.0,
+              "hit_rate": 0.0,
+              "trades": 0,
+              "positive": 0,
+              "symbols": []
+            },
             {
               "week": "2026-W48",
               "entry_date": "2026-11-30",
@@ -26772,39 +26466,6 @@
               "trades": 0,
               "positive": 0,
               "symbols": []
-            },
-            {
-              "week": "2026-W51",
-              "entry_date": "2026-12-21",
-              "exit_date": "2026-12-24",
-              "defense": false,
-              "defense_reason": null,
-              "return": 0.05831482371722596,
-              "hit_rate": 100.0,
-              "trades": 4,
-              "positive": 4,
-              "symbols": [
-                {
-                  "symbol": "UUP",
-                  "positive": true,
-                  "return": 0.03
-                },
-                {
-                  "symbol": "BIL",
-                  "positive": true,
-                  "return": 0.06
-                },
-                {
-                  "symbol": "SHY",
-                  "positive": true,
-                  "return": 0.09
-                },
-                {
-                  "symbol": "LQD",
-                  "positive": true,
-                  "return": 0.05
-                }
-              ]
             }
           ],
           "weekly_results": [
@@ -26828,49 +26489,33 @@
               "score": 30.0,
               "return": 0.07332385119891427,
               "positive": true
-            },
-            {
-              "week": "2026-W51",
-              "symbol": "UUP",
-              "score": 100.0,
-              "return": 0.03370484953191255,
-              "positive": true
-            },
-            {
-              "week": "2026-W51",
-              "symbol": "BIL",
-              "score": 43.33,
-              "return": 0.06464766645581932,
-              "positive": true
-            },
-            {
-              "week": "2026-W51",
-              "symbol": "SHY",
-              "score": 30.0,
-              "return": 0.08635541195720631,
-              "positive": true
-            },
-            {
-              "week": "2026-W51",
-              "symbol": "LQD",
-              "score": 26.67,
-              "return": 0.048551366923965666,
-              "positive": true
             }
           ]
         }
       },
       "mr_stocks": {
-        "hit_rate": 73.3,
-        "avg_return": 1.78,
-        "total_trades": 30,
-        "positive_trades": 22,
-        "defense_weeks": 1,
-        "active_weeks": 3,
+        "hit_rate": 65.0,
+        "avg_return": 1.414,
+        "total_trades": 20,
+        "positive_trades": 13,
+        "defense_weeks": 2,
+        "active_weeks": 2,
         "n_weeks": 4,
-        "window_start": "2026-11-30",
-        "window_end": "2026-12-24",
+        "window_start": "2026-11-23",
+        "window_end": "2026-12-18",
         "weekly_summary": [
+          {
+            "week": "2026-W47",
+            "entry_date": "2026-11-23",
+            "exit_date": "2026-11-27",
+            "defense": true,
+            "defense_reason": "VIX 35.9 > 30.0 | VIX Spike +41.0%",
+            "return": 0.0,
+            "hit_rate": 0.0,
+            "trades": 0,
+            "positive": 0,
+            "symbols": []
+          },
           {
             "week": "2026-W48",
             "entry_date": "2026-11-30",
@@ -27006,69 +26651,6 @@
                 "symbol": "CVS",
                 "positive": false,
                 "return": -1.85
-              }
-            ]
-          },
-          {
-            "week": "2026-W51",
-            "entry_date": "2026-12-21",
-            "exit_date": "2026-12-24",
-            "defense": false,
-            "defense_reason": null,
-            "return": 2.510895920800982,
-            "hit_rate": 90.0,
-            "trades": 10,
-            "positive": 9,
-            "symbols": [
-              {
-                "symbol": "CRM",
-                "positive": false,
-                "return": -1.9
-              },
-              {
-                "symbol": "PFE",
-                "positive": true,
-                "return": 3.89
-              },
-              {
-                "symbol": "TFC",
-                "positive": true,
-                "return": 1.66
-              },
-              {
-                "symbol": "USB",
-                "positive": true,
-                "return": 2.23
-              },
-              {
-                "symbol": "SYK",
-                "positive": true,
-                "return": 2.65
-              },
-              {
-                "symbol": "GILD",
-                "positive": true,
-                "return": 5.89
-              },
-              {
-                "symbol": "JNJ",
-                "positive": true,
-                "return": 1.97
-              },
-              {
-                "symbol": "UBER",
-                "positive": true,
-                "return": 2.31
-              },
-              {
-                "symbol": "DOW",
-                "positive": true,
-                "return": 2.6
-              },
-              {
-                "symbol": "AIG",
-                "positive": true,
-                "return": 3.82
               }
             ]
           }
@@ -27213,76 +26795,6 @@
             "score": 80.14,
             "return": -1.8509290233161835,
             "positive": false
-          },
-          {
-            "week": "2026-W51",
-            "symbol": "CRM",
-            "score": 98.75,
-            "return": -1.9034552733870225,
-            "positive": false
-          },
-          {
-            "week": "2026-W51",
-            "symbol": "PFE",
-            "score": 87.5,
-            "return": 3.889537283585298,
-            "positive": true
-          },
-          {
-            "week": "2026-W51",
-            "symbol": "TFC",
-            "score": 87.5,
-            "return": 1.6607281682122998,
-            "positive": true
-          },
-          {
-            "week": "2026-W51",
-            "symbol": "USB",
-            "score": 86.25,
-            "return": 2.233254432665177,
-            "positive": true
-          },
-          {
-            "week": "2026-W51",
-            "symbol": "SYK",
-            "score": 85.0,
-            "return": 2.6505531009613614,
-            "positive": true
-          },
-          {
-            "week": "2026-W51",
-            "symbol": "GILD",
-            "score": 80.0,
-            "return": 5.8865489990630016,
-            "positive": true
-          },
-          {
-            "week": "2026-W51",
-            "symbol": "JNJ",
-            "score": 78.75,
-            "return": 1.966065355232094,
-            "positive": true
-          },
-          {
-            "week": "2026-W51",
-            "symbol": "UBER",
-            "score": 78.75,
-            "return": 2.30590480722741,
-            "positive": true
-          },
-          {
-            "week": "2026-W51",
-            "symbol": "DOW",
-            "score": 77.5,
-            "return": 2.598424635135088,
-            "positive": true
-          },
-          {
-            "week": "2026-W51",
-            "symbol": "AIG",
-            "score": 76.25,
-            "return": 3.82139769931511,
-            "positive": true
           }
         ]
       },
@@ -27291,12 +26803,24 @@
         "avg_return": 0.965,
         "total_trades": 10,
         "positive_trades": 7,
-        "defense_weeks": 1,
+        "defense_weeks": 2,
         "active_weeks": 1,
         "n_weeks": 4,
-        "window_start": "2026-11-30",
-        "window_end": "2026-12-24",
+        "window_start": "2026-11-23",
+        "window_end": "2026-12-18",
         "weekly_summary": [
+          {
+            "week": "2026-W47",
+            "entry_date": "2026-11-23",
+            "exit_date": "2026-11-27",
+            "defense": true,
+            "defense_reason": "VIX 35.9 > 30.0 | VIX Spike +41.0%",
+            "return": 0.0,
+            "hit_rate": 0.0,
+            "trades": 0,
+            "positive": 0,
+            "symbols": []
+          },
           {
             "week": "2026-W48",
             "entry_date": "2026-11-30",
@@ -27384,19 +26908,6 @@
                 "return": 0.1
               }
             ]
-          },
-          {
-            "week": "2026-W51",
-            "entry_date": "2026-12-21",
-            "exit_date": "2026-12-24",
-            "defense": false,
-            "defense_reason": null,
-            "return": 0.0,
-            "hit_rate": 0.0,
-            "trades": 0,
-            "positive": 0,
-            "symbols": [],
-            "note": "No qualifying stocks"
           }
         ],
         "weekly_results": [
@@ -27473,13 +26984,26 @@
         ]
       },
       "mean_reversion": {
-        "hit_rate": 72.5,
-        "avg_return": 1.576,
-        "total_trades": 40,
-        "positive_trades": 29,
-        "defense_weeks": 1,
-        "active_weeks": 3,
+        "hit_rate": 66.7,
+        "avg_return": 1.265,
+        "total_trades": 30,
+        "positive_trades": 20,
+        "defense_weeks": 2,
+        "active_weeks": 2,
         "weekly_summary": [
+          {
+            "week": "2026-W47",
+            "entry_date": "2026-11-23",
+            "exit_date": "2026-11-27",
+            "defense": true,
+            "defense_reason": "VIX 35.9 > 30.0 | VIX Spike +41.0%",
+            "return": 0.0,
+            "hit_rate": 0.0,
+            "trades": 0,
+            "positive": 0,
+            "stock_symbols": [],
+            "etf_symbols": []
+          },
           {
             "week": "2026-W48",
             "entry_date": "2026-11-30",
@@ -27671,83 +27195,31 @@
                 "return": 0.1
               }
             ]
-          },
-          {
-            "week": "2026-W51",
-            "entry_date": "2026-12-21",
-            "exit_date": "2026-12-24",
-            "defense": false,
-            "defense_reason": null,
-            "return": 2.510895920800982,
-            "hit_rate": 90.0,
-            "trades": 10,
-            "positive": 9,
-            "stock_symbols": [
-              {
-                "symbol": "CRM",
-                "positive": false,
-                "return": -1.9
-              },
-              {
-                "symbol": "PFE",
-                "positive": true,
-                "return": 3.89
-              },
-              {
-                "symbol": "TFC",
-                "positive": true,
-                "return": 1.66
-              },
-              {
-                "symbol": "USB",
-                "positive": true,
-                "return": 2.23
-              },
-              {
-                "symbol": "SYK",
-                "positive": true,
-                "return": 2.65
-              },
-              {
-                "symbol": "GILD",
-                "positive": true,
-                "return": 5.89
-              },
-              {
-                "symbol": "JNJ",
-                "positive": true,
-                "return": 1.97
-              },
-              {
-                "symbol": "UBER",
-                "positive": true,
-                "return": 2.31
-              },
-              {
-                "symbol": "DOW",
-                "positive": true,
-                "return": 2.6
-              },
-              {
-                "symbol": "AIG",
-                "positive": true,
-                "return": 3.82
-              }
-            ],
-            "etf_symbols": []
           }
         ],
         "stock_performance": {
-          "hit_rate": 73.3,
-          "avg_return": 1.78,
-          "total_trades": 30,
-          "positive_trades": 22,
-          "defense_weeks": 1,
-          "active_weeks": 3,
+          "hit_rate": 65.0,
+          "avg_return": 1.414,
+          "total_trades": 20,
+          "positive_trades": 13,
+          "defense_weeks": 2,
+          "active_weeks": 2,
           "n_weeks": 4,
-          "window_start": "2026-11-30",
-          "window_end": "2026-12-24",
+          "window_start": "2026-11-23",
+          "window_end": "2026-12-18",
           "weekly_summary": [
+            {
+              "week": "2026-W47",
+              "entry_date": "2026-11-23",
+              "exit_date": "2026-11-27",
+              "defense": true,
+              "defense_reason": "VIX 35.9 > 30.0 | VIX Spike +41.0%",
+              "return": 0.0,
+              "hit_rate": 0.0,
+              "trades": 0,
+              "positive": 0,
+              "symbols": []
+            },
             {
               "week": "2026-W48",
               "entry_date": "2026-11-30",
@@ -27883,69 +27355,6 @@
                   "symbol": "CVS",
                   "positive": false,
                   "return": -1.85
-                }
-              ]
-            },
-            {
-              "week": "2026-W51",
-              "entry_date": "2026-12-21",
-              "exit_date": "2026-12-24",
-              "defense": false,
-              "defense_reason": null,
-              "return": 2.510895920800982,
-              "hit_rate": 90.0,
-              "trades": 10,
-              "positive": 9,
-              "symbols": [
-                {
-                  "symbol": "CRM",
-                  "positive": false,
-                  "return": -1.9
-                },
-                {
-                  "symbol": "PFE",
-                  "positive": true,
-                  "return": 3.89
-                },
-                {
-                  "symbol": "TFC",
-                  "positive": true,
-                  "return": 1.66
-                },
-                {
-                  "symbol": "USB",
-                  "positive": true,
-                  "return": 2.23
-                },
-                {
-                  "symbol": "SYK",
-                  "positive": true,
-                  "return": 2.65
-                },
-                {
-                  "symbol": "GILD",
-                  "positive": true,
-                  "return": 5.89
-                },
-                {
-                  "symbol": "JNJ",
-                  "positive": true,
-                  "return": 1.97
-                },
-                {
-                  "symbol": "UBER",
-                  "positive": true,
-                  "return": 2.31
-                },
-                {
-                  "symbol": "DOW",
-                  "positive": true,
-                  "return": 2.6
-                },
-                {
-                  "symbol": "AIG",
-                  "positive": true,
-                  "return": 3.82
                 }
               ]
             }
@@ -28090,76 +27499,6 @@
               "score": 80.14,
               "return": -1.8509290233161835,
               "positive": false
-            },
-            {
-              "week": "2026-W51",
-              "symbol": "CRM",
-              "score": 98.75,
-              "return": -1.9034552733870225,
-              "positive": false
-            },
-            {
-              "week": "2026-W51",
-              "symbol": "PFE",
-              "score": 87.5,
-              "return": 3.889537283585298,
-              "positive": true
-            },
-            {
-              "week": "2026-W51",
-              "symbol": "TFC",
-              "score": 87.5,
-              "return": 1.6607281682122998,
-              "positive": true
-            },
-            {
-              "week": "2026-W51",
-              "symbol": "USB",
-              "score": 86.25,
-              "return": 2.233254432665177,
-              "positive": true
-            },
-            {
-              "week": "2026-W51",
-              "symbol": "SYK",
-              "score": 85.0,
-              "return": 2.6505531009613614,
-              "positive": true
-            },
-            {
-              "week": "2026-W51",
-              "symbol": "GILD",
-              "score": 80.0,
-              "return": 5.8865489990630016,
-              "positive": true
-            },
-            {
-              "week": "2026-W51",
-              "symbol": "JNJ",
-              "score": 78.75,
-              "return": 1.966065355232094,
-              "positive": true
-            },
-            {
-              "week": "2026-W51",
-              "symbol": "UBER",
-              "score": 78.75,
-              "return": 2.30590480722741,
-              "positive": true
-            },
-            {
-              "week": "2026-W51",
-              "symbol": "DOW",
-              "score": 77.5,
-              "return": 2.598424635135088,
-              "positive": true
-            },
-            {
-              "week": "2026-W51",
-              "symbol": "AIG",
-              "score": 76.25,
-              "return": 3.82139769931511,
-              "positive": true
             }
           ]
         },
@@ -28168,12 +27507,24 @@
           "avg_return": 0.965,
           "total_trades": 10,
           "positive_trades": 7,
-          "defense_weeks": 1,
+          "defense_weeks": 2,
           "active_weeks": 1,
           "n_weeks": 4,
-          "window_start": "2026-11-30",
-          "window_end": "2026-12-24",
+          "window_start": "2026-11-23",
+          "window_end": "2026-12-18",
           "weekly_summary": [
+            {
+              "week": "2026-W47",
+              "entry_date": "2026-11-23",
+              "exit_date": "2026-11-27",
+              "defense": true,
+              "defense_reason": "VIX 35.9 > 30.0 | VIX Spike +41.0%",
+              "return": 0.0,
+              "hit_rate": 0.0,
+              "trades": 0,
+              "positive": 0,
+              "symbols": []
+            },
             {
               "week": "2026-W48",
               "entry_date": "2026-11-30",
@@ -28261,19 +27612,6 @@
                   "return": 0.1
                 }
               ]
-            },
-            {
-              "week": "2026-W51",
-              "entry_date": "2026-12-21",
-              "exit_date": "2026-12-24",
-              "defense": false,
-              "defense_reason": null,
-              "return": 0.0,
-              "hit_rate": 0.0,
-              "trades": 0,
-              "positive": 0,
-              "symbols": [],
-              "note": "No qualifying stocks"
             }
           ],
           "weekly_results": [
